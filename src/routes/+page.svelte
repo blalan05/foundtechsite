@@ -34,6 +34,10 @@
     var windowHalfX = document.body.clientWidth / 2;
     var windowHalfY = window.innerHeight / 2;
 
+    // Advance the animation by elapsed time so it runs at the same speed
+    // regardless of the display's refresh rate. 1 unit = one 60fps frame.
+    var lastTime = performance.now();
+
     init();
     animate();
 
@@ -118,25 +122,21 @@
 
     //
 
-    // Advance the animation by elapsed time so it runs at the same speed
-    // regardless of the display's refresh rate. 1 unit = one 60fps frame.
-    var lastTime = performance.now();
-
-    /** @param {number} [now] */
-    function animate(now = performance.now()) {
+    function animate() {
       requestAnimationFrame(animate);
 
+      var now = performance.now();
       var delta = now - lastTime;
       lastTime = now;
       // Ignore long gaps (e.g. a backgrounded tab) so the wave doesn't jump.
-      var frames = Math.min(Math.max(delta, 0), 100) / (1000 / 60);
+      var elapsed = Math.min(Math.max(delta, 0), 100) / (1000 / 60);
 
-      render(frames);
+      render(elapsed);
     }
 
-    /** @param {number} frames */
-    function render(frames) {
-      var ease = 1 - Math.pow(1 - 0.05, frames);
+    /** @param {number} elapsed */
+    function render(elapsed) {
+      var ease = 1 - Math.pow(1 - 0.05, elapsed);
       // @ts-ignore
       camera.position.x += (mouseX - camera.position.x) * ease;
       // @ts-ignore
@@ -162,7 +162,7 @@
       // @ts-ignore
       renderer.render(scene, camera);
 
-      count += 0.05 * frames;
+      count += 0.05 * elapsed;
     }
   });
 </script>
