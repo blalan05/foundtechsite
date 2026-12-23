@@ -108,9 +108,9 @@
 </div>
 
 <script>
-  import logo from '$lib/assets/FoundTech Logo.svg'
-  import fullvuelogo from '$lib/assets/horizontal-logo-text-tagline-dark.svg'
-  import SEOHead from '$lib/SEOHead.svelte'
+  import logo from '#lib/assets/FoundTech Logo.svg'
+  import fullvuelogo from '#lib/assets/horizontal-logo-text-tagline-dark.svg'
+  import SEOHead from '#lib/SEOHead.svelte'
 </script>
 
 <style>
@@ -184,7 +184,7 @@
 
   .hero-bg {
     position: absolute;
-    background-image: url('$lib/assets/Homepage-4.webp');
+    background-image: url('#lib/assets/Homepage-4.webp');
     background-repeat: no-repeat;
     background-size: cover;
     z-index: 10;
@@ -412,7 +412,7 @@
     max-height: 650px;
     color: white;
     background-color: #212121;
-    background-image: url('$lib/assets/about-dark-bg-3.webp');
+    background-image: url('#lib/assets/about-dark-bg-3.webp');
     background-size: cover;
     background-position: 50% 70%;
     display: flex;

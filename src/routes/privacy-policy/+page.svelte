@@ -1,6 +1,6 @@
 <script>
-  import SEOHead from "$lib/SEOHead.svelte";
-  import { LEGAL } from "$lib/legal.js";
+  import SEOHead from "#lib/SEOHead.svelte";
+  import { LEGAL } from "#lib/legal.js";
 </script>
 
 <SEOHead

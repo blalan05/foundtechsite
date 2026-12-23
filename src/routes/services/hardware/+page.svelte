@@ -1,9 +1,9 @@
 <script>
-  import SEOHead from "$lib/SEOHead.svelte";
-  import cameraPrimary from "$lib/assets/PXL_20260723_030742880.webp";
-  import cameraGallery1 from "$lib/assets/PXL_20260723_030828118.webp";
-  import cameraGallery2 from "$lib/assets/PXL_20260723_030829934.webp";
-  import cameraGallery3 from "$lib/assets/PXL_20260723_030910119.webp";
+  import SEOHead from "#lib/SEOHead.svelte";
+  import cameraPrimary from "#lib/assets/PXL_20260723_030742880.webp";
+  import cameraGallery1 from "#lib/assets/PXL_20260723_030828118.webp";
+  import cameraGallery2 from "#lib/assets/PXL_20260723_030829934.webp";
+  import cameraGallery3 from "#lib/assets/PXL_20260723_030910119.webp";
 </script>
 
 <SEOHead
@@ -118,7 +118,7 @@
     flex-direction: column;
     align-items: center;
     width: 100%;
-    background-image: url("$lib/assets/FullVue-bg-1.webp"),
+    background-image: url("#lib/assets/FullVue-bg-1.webp"),
       linear-gradient(to bottom, white, var(--lightblue), white);
     background-repeat: no-repeat;
     background-attachment: scroll;
@@ -270,7 +270,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url("$lib/assets/FullVue-bg-2.webp");
+    background-image: url("#lib/assets/FullVue-bg-2.webp");
     background-size: 1920px;
     background-repeat: no-repeat;
     background-position: center;

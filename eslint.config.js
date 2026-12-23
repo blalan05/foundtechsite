@@ -11,11 +11,12 @@ export default ts.config(
 		languageOptions: {
 			globals: {
 				...globals.browser,
-				...globals.node
+				...globals.node,
+				gtag: 'readonly'
 			}
 		}
 	},
 	{
-		ignores: ['.svelte-kit/**', 'build/**', 'node_modules/**']
+		ignores: ['.svelte-kit/**', '.netlify/**', 'build/**', 'node_modules/**']
 	}
 );

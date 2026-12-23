@@ -1,8 +1,8 @@
 <script>
-  import logo from "$lib/assets/FoundTech Logo.svg";
-  import Analytics from "$lib/analytics.svelte";
+  import logo from "#lib/assets/FoundTech Logo.svg";
+  import Analytics from "#lib/analytics.svelte";
   import { onMount } from "svelte";
-  import { page } from "$app/stores";
+  import { page } from "$app/state";
 
   const yearDate = new Date().getFullYear();
 
@@ -48,27 +48,27 @@
 
   <div class="dt-nav-container">
     <ul>
-      <li><a href="/" class:dt-active={$page.url.pathname === "/"}>Home</a></li>
+      <li><a href="/" class:dt-active={page.url.pathname === "/"}>Home</a></li>
       <li>
         <a
           href="/services"
-          class:dt-active={$page.url.pathname === "/services/"}
+          class:dt-active={page.url.pathname === "/services/"}
         >
           Services
         </a>
       </li>
       <li>
-        <a href="/fullvue" class:dt-active={$page.url.pathname === "/fullvue/"}
+        <a href="/fullvue" class:dt-active={page.url.pathname === "/fullvue/"}
           >FullVue</a
         >
       </li>
       <li>
-        <a href="/about" class:dt-active={$page.url.pathname === "/about/"}
+        <a href="/about" class:dt-active={page.url.pathname === "/about/"}
           >About</a
         >
       </li>
       <li>
-        <a href="/contact" class:dt-active={$page.url.pathname === "/contact/"}
+        <a href="/contact" class:dt-active={page.url.pathname === "/contact/"}
           >Contact</a
         >
       </li>
@@ -136,21 +136,21 @@
       <li
         on:click={isOpen ? toggleNav : null}
         on:keypress={closeOnKeyPress}
-        class:mobile-active={$page.url.pathname === "/"}
+        class:mobile-active={page.url.pathname === "/"}
       >
         <a href="/">Home</a>
       </li>
       <li
         on:click={isOpen ? toggleNav : null}
         on:keypress={closeOnKeyPress}
-        class:mobile-active={$page.url.pathname === "/services/"}
+        class:mobile-active={page.url.pathname === "/services/"}
       >
         <a href="/services">Services</a>
       </li>
       <li
         on:click={isOpen ? toggleNav : null}
         on:keypress={closeOnKeyPress}
-        class:mobile-active={$page.url.pathname === "/fullvue/"}
+        class:mobile-active={page.url.pathname === "/fullvue/"}
       >
         <a href="/fullvue">FullVue</a>
       </li>
@@ -158,14 +158,14 @@
       <li
         on:click={isOpen ? toggleNav : null}
         on:keypress={closeOnKeyPress}
-        class:mobile-active={$page.url.pathname === "/about/"}
+        class:mobile-active={page.url.pathname === "/about/"}
       >
         <a href="/about">About</a>
       </li>
       <li
         on:click={isOpen ? toggleNav : null}
         on:keypress={closeOnKeyPress}
-        class:mobile-active={$page.url.pathname === "/contact/"}
+        class:mobile-active={page.url.pathname === "/contact/"}
       >
         <a href="/contact">Contact</a>
       </li>

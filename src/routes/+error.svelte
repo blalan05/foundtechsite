@@ -1,17 +1,17 @@
 <script>
-  import { page } from "$app/stores";
+  import { page } from "$app/state";
 </script>
 
 <svelte:head>
-  <title>{$page.status === 404 ? "Page not found | FoundTech" : "Something went wrong | FoundTech"}</title>
+  <title>{page.status === 404 ? "Page not found | FoundTech" : "Something went wrong | FoundTech"}</title>
   <meta name="robots" content="noindex" />
 </svelte:head>
 
 <div>
   <section class="error-section">
     <div class="error-content">
-      <p class="status">{$page.status}</p>
-      <h1>{$page.status === 404 ? "That page doesn't exist." : "Something went wrong."}</h1>
+      <p class="status">{page.status}</p>
+      <h1>{page.status === 404 ? "That page doesn't exist." : "Something went wrong."}</h1>
       <p>Here's where most people are headed:</p>
       <div class="error-links">
         <a href="/services">Our Services</a>

@@ -1,5 +1,5 @@
 <script>
-  import SEOHead from "$lib/SEOHead.svelte";
+  import SEOHead from "#lib/SEOHead.svelte";
 </script>
 
 <SEOHead
@@ -131,7 +131,7 @@
     flex-direction: column;
     align-items: center;
     width: 100%;
-    background-image: url("$lib/assets/FullVue-bg-1.webp"),
+    background-image: url("#lib/assets/FullVue-bg-1.webp"),
       linear-gradient(to bottom, white, var(--lightblue), white);
     background-repeat: no-repeat;
     background-attachment: scroll;
@@ -162,7 +162,7 @@
     border-radius: 3rem;
     box-shadow: 15px 20px 60px 20px #777777;
     background-color: darkslategray;
-    /* background-image: url("$lib/assets/JobsDashboard.webp"); */
+    /* background-image: url("#lib/assets/JobsDashboard.webp"); */
     background-repeat: no-repeat;
     background-size: cover;
   }
@@ -211,7 +211,7 @@
 
   .qb-inv-importer {
     /* background-color: darkslateblue; */
-    background-image: url("$lib/assets/importer-1.webp");
+    background-image: url("#lib/assets/importer-1.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: 41% top;
@@ -223,13 +223,13 @@
 
   .inventory-control {
     /* background-color: darkslateblue; */
-    background-image: url("$lib/assets/InventoryControl-2.webp");
+    background-image: url("#lib/assets/InventoryControl-2.webp");
     background-repeat: no-repeat;
     background-size: cover;
   }
 
   .hardware-solutions {
-    background-image: url("$lib/assets/PXL_20260723_030742880.webp");
+    background-image: url("#lib/assets/PXL_20260723_030742880.webp");
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -242,7 +242,7 @@
   }
 
   .sales {
-    background-image: url("$lib/assets/QuoteSingle.webp");
+    background-image: url("#lib/assets/QuoteSingle.webp");
     background-repeat: no-repeat;
     background-size: cover;
   }
@@ -473,7 +473,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url("$lib/assets/FullVue-bg-2.webp");
+    background-image: url("#lib/assets/FullVue-bg-2.webp");
     background-size: 1920px;
     background-repeat: no-repeat;
     background-position: center;

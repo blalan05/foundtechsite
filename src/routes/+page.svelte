@@ -8,10 +8,10 @@
     Scene,
   } from "three";
   import { onMount } from "svelte";
-  import spriteDot from "$lib/assets/Dot.webp";
-  import jobsDashboard from "$lib/assets/JobsDashboard.webp";
-  import jobSingle from "$lib/assets/JobSingle.webp";
-  import SEOHead from "$lib/SEOHead.svelte";
+  import spriteDot from "#lib/assets/Dot.webp";
+  import jobsDashboard from "#lib/assets/JobsDashboard.webp";
+  import jobSingle from "#lib/assets/JobSingle.webp";
+  import SEOHead from "#lib/SEOHead.svelte";
 
   onMount(async () => {
     var SEPARATION = 150,
@@ -118,17 +118,29 @@
 
     //
 
-    function animate() {
+    // Advance the animation by elapsed time so it runs at the same speed
+    // regardless of the display's refresh rate. 1 unit = one 60fps frame.
+    var lastTime = performance.now();
+
+    /** @param {number} [now] */
+    function animate(now = performance.now()) {
       requestAnimationFrame(animate);
 
-      render();
+      var delta = now - lastTime;
+      lastTime = now;
+      // Ignore long gaps (e.g. a backgrounded tab) so the wave doesn't jump.
+      var frames = Math.min(Math.max(delta, 0), 100) / (1000 / 60);
+
+      render(frames);
     }
 
-    function render() {
+    /** @param {number} frames */
+    function render(frames) {
+      var ease = 1 - Math.pow(1 - 0.05, frames);
       // @ts-ignore
-      camera.position.x += (mouseX - camera.position.x) * 0.05;
+      camera.position.x += (mouseX - camera.position.x) * ease;
       // @ts-ignore
-      camera.position.y += (-mouseY - camera.position.y) * 0.05;
+      camera.position.y += (-mouseY - camera.position.y) * ease;
       // @ts-ignore
       camera.lookAt(scene.position);
 
@@ -150,7 +162,7 @@
       // @ts-ignore
       renderer.render(scene, camera);
 
-      count += 0.05;
+      count += 0.05 * frames;
     }
   });
 </script>
@@ -608,7 +620,7 @@
   }
 
   .cards-callout-bg {
-    background-image: url("$lib/assets/Homepage-2-fixed.webp");
+    background-image: url("#lib/assets/Homepage-2-fixed.webp");
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position-y: bottom;
@@ -720,13 +732,13 @@
   }
 
   .cards .card-bg .card-graphic.app-dev {
-    background-image: url("$lib/assets/app-dev-light.webp");
+    background-image: url("#lib/assets/app-dev-light.webp");
   }
   .cards .card-bg .card-graphic.soft-int {
-    background-image: url("$lib/assets/integration-edited.webp");
+    background-image: url("#lib/assets/integration-edited.webp");
   }
   .cards .card-bg .card-graphic.maint-sup {
-    background-image: url("$lib/assets/Software-Maintenance-and-Support.webp");
+    background-image: url("#lib/assets/Software-Maintenance-and-Support.webp");
     background-position: center;
     background-repeat: no-repeat;
   }
@@ -787,7 +799,7 @@
   }
 
   .quote-container {
-    background-image: url("$lib/assets/quote_background.webp");
+    background-image: url("#lib/assets/quote_background.webp");
     background-repeat: no-repeat;
     background-size: cover;
     height: 8em;
@@ -796,7 +808,7 @@
   }
 
   .approach-cta-bg {
-    background-image: url("$lib/assets/Homepage-4.webp");
+    background-image: url("#lib/assets/Homepage-4.webp");
     background-size: cover;
     background-repeat: no-repeat;
     background-position-y: bottom;

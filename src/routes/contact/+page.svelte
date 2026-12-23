@@ -1,5 +1,5 @@
 <script>
-  import SEOHead from "$lib/SEOHead.svelte";
+  import SEOHead from "#lib/SEOHead.svelte";
 </script>
 
 <SEOHead
@@ -97,7 +97,7 @@
     justify-content: center;
     align-items: center;
     width: 100%;
-    background-image: url("$lib/assets/Homepage-4.webp"),
+    background-image: url("#lib/assets/Homepage-4.webp"),
       linear-gradient(to bottom, white, var(--lightblue), white 35%);
     background-size: cover;
     background-repeat: no-repeat;
@@ -196,7 +196,7 @@
 
   @media (min-width: 768px) {
     .contact-section {
-      background-image: url("$lib/assets/Homepage-4.webp"),
+      background-image: url("#lib/assets/Homepage-4.webp"),
         linear-gradient(to bottom, white 5%, var(--lightblue), white 50%);
     }
 

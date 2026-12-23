@@ -1,9 +1,9 @@
 <script>
-  import SEOHead from "$lib/SEOHead.svelte";
-  import coreScreenshot from "$lib/assets/JobSingle.webp";
-  import fieldScreenshot from "$lib/assets/RoadDialog.webp";
-  import attendanceScreenshot from "$lib/assets/PayrollSingle.webp";
-  import salesScreenshot from "$lib/assets/QuoteSingle.webp";
+  import SEOHead from "#lib/SEOHead.svelte";
+  import coreScreenshot from "#lib/assets/JobSingle.webp";
+  import fieldScreenshot from "#lib/assets/RoadDialog.webp";
+  import attendanceScreenshot from "#lib/assets/PayrollSingle.webp";
+  import salesScreenshot from "#lib/assets/QuoteSingle.webp";
 </script>
 
 <SEOHead
@@ -205,7 +205,7 @@
     flex-direction: column;
     align-items: center;
     width: 100%;
-    background-image: url("$lib/assets/FullVue-bg-1.webp"),
+    background-image: url("#lib/assets/FullVue-bg-1.webp"),
       linear-gradient(to bottom, white, var(--lightblue), white);
     background-repeat: no-repeat;
     background-attachment: scroll;
@@ -235,7 +235,7 @@
     margin-bottom: 10rem;
     border-radius: 3rem;
     box-shadow: 15px 20px 60px 20px #777777;
-    background-image: url("$lib/assets/JobsDashboard.webp");
+    background-image: url("#lib/assets/JobsDashboard.webp");
     background-repeat: no-repeat;
     background-size: cover;
   }
@@ -531,7 +531,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url("$lib/assets/FullVue-bg-2.webp");
+    background-image: url("#lib/assets/FullVue-bg-2.webp");
     background-size: 1920px;
     background-repeat: no-repeat;
     background-position: center;
