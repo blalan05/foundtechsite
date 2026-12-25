@@ -1,38 +1,38 @@
-# create-svelte
+# foundtechsolutions.com
 
-Everything you need to build a Svelte project, powered by [`create-svelte`](https://github.com/sveltejs/kit/tree/master/packages/create-svelte).
+The FoundTech company site: a static SvelteKit site, built and served by Netlify.
 
-## Creating a project
-
-If you're seeing this, you've probably already done this step. Congrats!
+## Work on it
 
 ```bash
-# create a new project in the current directory
-npm create svelte@latest
-
-# create a new project in my-app
-npm create svelte@latest my-app
+npm ci
+npm run dev      # local copy
+npm run build    # also fails on any link that leads nowhere
+npm run check    # types
+npm run lint
+npm test         # the homepage wave's timing
 ```
 
-## Developing
+Node 22.17 or newer.
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+## Where things are
 
-```bash
-npm run dev
+| What | Where |
+|---|---|
+| Pages | `src/routes` |
+| Shared parts: header, footer, hero, cards, form | `src/lib` |
+| Colors, type, buttons, spacing | `src/app.css` |
+| Company details, menu, pages search engines should skip | `src/lib/site.js` |
+| Legal document versions | `src/lib/legal.js` |
+| Homepage wave | `src/lib/wave` |
+| Redirects and headers for Netlify | `_redirects`, `_headers` |
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
+## Good to know
 
-## Building
-
-To create a production version of your app:
-
-```bash
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
+- **A new page** needs only its `+page.svelte` with an `<SEOHead>`. The sitemap finds it by itself. To keep a page out of
+  search results, add it to `UNLISTED` in `src/lib/site.js`.
+- **The contact form** is handled by Netlify Forms, which finds it in the built HTML. Renaming a field renames its column
+  in Netlify. The local copy can't show whether Netlify stores a message; test that on a deploy preview.
+- **Pictures** go through `<enhanced:img>`, which makes the sizes and formats. Commit one good original, cropped to what
+  matters, and never one that shows a customer's data.
+- **Analytics** runs only on the live address. Google counts page views by itself, so don't send them from the code.

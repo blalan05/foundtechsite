@@ -68,8 +68,9 @@
   lead="One system for quotes, jobs, field work, purchasing and invoicing, for small businesses that bill time and materials. The people who wrote it answer your email."
 >
   {#snippet title()}<span class="brand-text">FullVue</span>, the ERP we build and support{/snippet}
-  <a class="button" href="{FULLVUE_SITE}/trial">Start a free 14-day trial</a>
-  <a class="button secondary" href="{FULLVUE_SITE}/pricing">See prices</a>
+  <!-- Google Analytics reports these ids, which tells the FullVue links apart. -->
+  <a class="button" id="fullvue-hero-trial" href="{FULLVUE_SITE}/trial">Start a free 14-day trial</a>
+  <a class="button secondary" id="fullvue-hero-pricing" href="{FULLVUE_SITE}/pricing">See prices</a>
 </Hero>
 
 <div class="section container features">
@@ -124,8 +125,8 @@
     <CardGrid cards={MODULES} />
     <p>
       There are more, from accounting to hiring. <a href="{FULLVUE_SITE}/modules">See every module on fullvue.io</a>.
-      Core costs $1,500 a year for up to 10 employees, and
-      <a href="{FULLVUE_SITE}/pricing">the other prices are posted too</a>. The trial needs no credit card.
+      Core is $1,500 a year for up to 10 employees. Each other module adds its own price, and
+      <a href="{FULLVUE_SITE}/pricing">they are all posted</a>. The trial needs no credit card.
     </p>
   </div>
 </section>
@@ -150,7 +151,7 @@
   topic="fullvue"
   label="Ask us about FullVue"
 >
-  <a class="button secondary" href="{FULLVUE_SITE}/trial">Start a free trial</a>
+  <a class="button secondary" id="fullvue-closing-trial" href="{FULLVUE_SITE}/trial">Start a free trial</a>
 </CallToAction>
 
 <style>

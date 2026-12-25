@@ -11,24 +11,24 @@
   <h1>Account Deletion Guide</h1>
   
   <div class="warning-box">
-    <h2>⚠️ Important Notice</h2>
+    <h2>Important Notice</h2>
     <p><strong>Account deletion is permanent and cannot be undone.</strong> All your personal data will be permanently removed from ShowVue. Please read this guide carefully before proceeding.</p>
   </div>
 
   <h2>What Gets Deleted</h2>
   <p>When you delete your account, the following information will be <strong>permanently removed</strong>:</p>
   <ul>
-    <li>✅ <strong>Personal Profile</strong>: Name, email, contact information, profile picture, bio</li>
-    <li>✅ <strong>Login Information</strong>: Password, login sessions, connected social accounts</li>
-    <li>✅ <strong>Notification Preferences</strong>: Email and push notification settings</li>
-    <li>✅ <strong>Uploaded Files</strong>: Profile pictures, documents, and uploaded files</li>
+    <li><strong>Personal Profile</strong>: Name, email, contact information, profile picture, bio</li>
+    <li><strong>Login Information</strong>: Password, login sessions, connected social accounts</li>
+    <li><strong>Notification Preferences</strong>: Email and push notification settings</li>
+    <li><strong>Uploaded Files</strong>: Profile pictures, documents, and uploaded files</li>
   </ul>
 
   <h2>What Remains (Anonymized)</h2>
   <p>To preserve show history, some information will remain but be <strong>anonymized</strong>:</p>
   <ul>
-    <li>📋 <strong>Show Participation Records</strong>: Your roles in shows remain for historical records, but your name is replaced with "User account deleted"</li>
-    <li>🎭 <strong>Show and Event Data</strong>: Shows, events, and performance information remain intact for other users</li>
+    <li><strong>Show Participation Records</strong>: Your roles in shows remain for historical records, but your name is replaced with "User account deleted"</li>
+    <li><strong>Show and Event Data</strong>: Shows, events, and performance information remain intact for other users</li>
   </ul>
 
   <h2>Step-by-Step Instructions</h2>
@@ -66,7 +66,7 @@
     <li>Click <strong>"Permanently Delete Account"</strong></li>
   </ol>
   <blockquote>
-    <p><strong>🚨 Final Warning</strong>: After clicking this button, your account cannot be recovered.</p>
+    <p><strong>Final Warning</strong>: After clicking this button, your account cannot be recovered.</p>
   </blockquote>
 
   <h3>Step 4: Account Deleted</h3>
@@ -116,15 +116,15 @@
   <h2>Alternatives to Account Deletion</h2>
   <p>Before deleting your account, consider these alternatives:</p>
   <ul>
-    <li>👁️ <strong>Deactivate Account</strong>: Temporarily disable your account while keeping your data safe (contact support)</li>
-    <li>🔧 <strong>Update Privacy Settings</strong>: Adjust what information is visible to other users</li>
-    <li>🔕 <strong>Disable Notifications</strong>: Turn off all email and push notifications in your settings</li>
+    <li><strong>Deactivate Account</strong>: Temporarily disable your account while keeping your data safe (contact support)</li>
+    <li><strong>Update Privacy Settings</strong>: Adjust what information is visible to other users</li>
+    <li><strong>Disable Notifications</strong>: Turn off all email and push notifications in your settings</li>
   </ul>
 
   <h2>Need Help?</h2>
   <p>If you have questions about account deletion or need assistance:</p>
   <ul>
-    <li>📧 <strong>Email Support</strong>: support@showvue.io</li>
+    <li><strong>Email Support</strong>: <a href="mailto:support@showvue.io">support@showvue.io</a></li>
     <li>🆘 <strong>Help Center</strong>: Browse our FAQ and support articles</li>
   </ul>
 
@@ -132,7 +132,7 @@
   <ul>
     <li><strong>Delete Account</strong>: Go to Account Settings inside the ShowVue app</li>
     <li><strong>Help Center</strong>: Browse the FAQ and support articles inside the ShowVue app</li>
-    <li><strong>Contact Support</strong>: Email support@showvue.io</li>
+    <li><strong>Contact Support</strong>: Email <a href="mailto:support@showvue.io">support@showvue.io</a></li>
   </ul>
 
   <p><em>Last updated: December 19th, 2024</em></p>

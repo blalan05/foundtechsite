@@ -115,7 +115,7 @@
       </p>
       <div class="actions">
         <a class="button" href="/fullvue">See what FullVue does</a>
-        <a class="button secondary" href="{FULLVUE_SITE}/trial">Try it free for 14 days</a>
+        <a class="button secondary" id="home-fullvue-trial" href="{FULLVUE_SITE}/trial">Try it free for 14 days</a>
       </div>
     </div>
     <enhanced:img

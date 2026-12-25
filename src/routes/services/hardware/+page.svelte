@@ -6,7 +6,7 @@
 </script>
 
 <SEOHead
-  title="Raspberry Pi & Embedded Hardware Builds | FoundTech"
+  title="Custom Raspberry Pi Displays and Camera Systems | FoundTech"
   description="Custom Raspberry Pi devices for museums and theaters: presence sensing, livestream and recording, 3D-printed cases, and on-site installation."
   crumbs={[
     { name: "Services", path: "/services" },
@@ -23,7 +23,7 @@
 </Hero>
 
 <div class="section container features">
-  <Feature title="A theater camera that streams and records">
+  <Feature title="A theater camera for the house and backstage monitors">
     {#snippet media()}
       <div class="photos">
         <enhanced:img
@@ -46,7 +46,7 @@
       </div>
     {/snippet}
     <p>
-      A theater needed to show its performances on the house and backstage monitors and record them at the same time. We
+      A theater needed to stream its performances to monitors around the building and record them at the same time. We
       built a Raspberry Pi system with a USB camera and a USB microphone, in a 3D-printed case made to hang in the
       theater.
     </p>

@@ -2,7 +2,7 @@
   const STEPS = [
     "A real person reads your message and replies within one business day.",
     "We ask how you work today and what gets in the way.",
-    "You get a quote. Nothing starts until we've agreed on it in writing.",
+    "For custom work you get a quote, and nothing starts until we've agreed on it in writing.",
   ];
 </script>
 

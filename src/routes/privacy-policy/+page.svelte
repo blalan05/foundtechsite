@@ -122,8 +122,8 @@
   </p>
   <p>
     ShowVue can also send SMS notifications on a theater&rsquo;s behalf &mdash; for example casting
-    role offers &mdash; where recipients have opted in; the in-app ShowVue Terms of Use and Privacy
-    Policy describe that program, including STOP/HELP instructions. Text messaging originator
+    role offers &mdash; where recipients have opted in; the in-app ShowVue
+    <a href="https://showvue.io/terms">Terms of Use</a> and <a href="https://showvue.io/privacy">Privacy Policy</a> describe that program, including STOP/HELP instructions. Text messaging originator
     opt-in data and consent will not be shared with any third parties.
   </p>
   <p>

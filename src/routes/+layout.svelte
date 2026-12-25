@@ -2,7 +2,7 @@
   import { onMount } from "svelte";
   import "../app.css";
   import font from "#lib/assets/fonts/space-grotesk.woff2";
-  import { startAnalytics } from "#lib/analytics.js";
+  import { startAnalytics, track } from "#lib/analytics.js";
   import Footer from "#lib/Footer.svelte";
   import Header from "#lib/Header.svelte";
 
@@ -10,11 +10,18 @@
 
   onMount(startAnalytics);
 
+  /** Google counts clicks to other sites by itself, but not on an email address. @param {MouseEvent} event */
+  function onclick({ target }) {
+    if (target instanceof Element && target.closest('a[href^="mailto:"]')) track("email_click");
+  }
+
 </script>
 
 <svelte:head>
   <link rel="preload" href={font} as="font" type="font/woff2" crossorigin="anonymous" />
 </svelte:head>
+
+<svelte:document {onclick} />
 
 <a class="skip" href="#main">Skip to content</a>
 <Header />

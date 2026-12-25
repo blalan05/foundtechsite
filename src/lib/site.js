@@ -30,7 +30,7 @@ export const ORGANIZATION = {
 	logo: `${ORIGIN}/logo.png`,
 	image: `${ORIGIN}/og-image.png`,
 	description:
-		'Veteran-owned software company in Appleton, Wisconsin. Builds software for small manufacturers, trades and other hands-on businesses: custom tools, QuickBooks Online integrations, small devices, and FullVue, an ERP.',
+		'Veteran-owned software company in Appleton, Wisconsin. Builds software for small businesses, from manufacturers and trades to theaters and museums: custom tools and hardware, and FullVue, an ERP.',
 	email: EMAIL,
 	address: {
 		'@type': 'PostalAddress',

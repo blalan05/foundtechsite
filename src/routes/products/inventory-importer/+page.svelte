@@ -7,7 +7,7 @@
   const STEPS = [
     "Choose the vendor and open the file they sent you.",
     "Match its columns to the fields QuickBooks needs. Save the match for next time.",
-    "Set your margin, and the sales prices follow from the costs.",
+    "Set your pricing rule, and the sales prices follow from the costs.",
     "Check the list. Every row is marked valid, warning or error, and you can edit it on the spot.",
     "Import. The items go into your QuickBooks Online company.",
   ];
@@ -15,7 +15,7 @@
 
 <SEOHead
   title="Bulk Import Inventory Into QuickBooks Online | FoundTech"
-  description="The Inventory Importer loads thousands of items into QuickBooks Online from vendor files: match the columns, set your margin, check every row, import."
+  description="The Inventory Importer loads thousands of items into QuickBooks Online from vendor files: match the columns, set your prices, check every row, import."
   crumbs={[
     { name: "Products", path: "/products" },
     { name: "Inventory Importer", path: "/products/inventory-importer" },

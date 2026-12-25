@@ -35,7 +35,7 @@
 </script>
 
 <SEOHead
-  title="About FoundTech | Veteran-Owned Software, Appleton WI"
+  title="About Foundational Technologies (FoundTech), Appleton WI"
   description="Foundational Technologies is a veteran-owned software company in Appleton, Wisconsin. We build custom software and hardware for small businesses, and make FullVue."
 />
 

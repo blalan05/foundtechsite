@@ -68,7 +68,7 @@
 >
   <input type="hidden" name="form-name" value="contact" />
   <!-- Netlify fills in the number, so mail programs don't pile every message into one thread. -->
-  <input type="hidden" name="subject" value={"Website message (%{submissionId})"} />
+  <input type="hidden" name="subject" data-remove-prefix value={"Website message (%{submissionId})"} />
   <p class="trap" aria-hidden="true">
     <label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
   </p>
