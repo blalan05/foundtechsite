@@ -1,5 +1,5 @@
 <script>
-  import { goto } from "$app/navigation";
+  import { goto, preloadCode } from "$app/navigation";
   import { resolve } from "$app/paths";
   import { onMount } from "svelte";
   import { track } from "#lib/analytics.js";
@@ -30,6 +30,9 @@
     if (started) return;
     started = true;
     track("contact_start");
+    // Fetched before the message goes, so a connection that drops right after can't hide that it arrived.
+    // If this fails, the page is fetched after the send instead.
+    preloadCode("/thank-you").catch(() => {});
   }
 
   /**

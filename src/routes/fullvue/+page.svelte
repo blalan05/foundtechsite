@@ -84,7 +84,7 @@
     {/snippet}
     <p>
       Send your customer a link. They read the quote and sign it from their phone or computer, with no account to set up.
-      The tasks and materials you quoted carry over to the job.
+      When you turn the signed quote into a job, the tasks and materials you quoted come with it.
     </p>
   </Feature>
 

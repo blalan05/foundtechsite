@@ -1,20 +1,21 @@
 <script>
+  import { afterNavigate } from "$app/navigation";
   import { onMount } from "svelte";
   import "../app.css";
   import font from "#lib/assets/fonts/space-grotesk.woff2";
-  import { startAnalytics, track } from "#lib/analytics.js";
+  import { countPage, startAnalytics, track } from "#lib/analytics.js";
   import Footer from "#lib/Footer.svelte";
   import Header from "#lib/Header.svelte";
 
   let { children } = $props();
 
   onMount(startAnalytics);
+  afterNavigate(countPage);
 
   /** Google counts clicks to other sites by itself, but not on an email address. @param {MouseEvent} event */
   function onclick({ target }) {
     if (target instanceof Element && target.closest('a[href^="mailto:"]')) track("email_click");
   }
-
 </script>
 
 <svelte:head>
