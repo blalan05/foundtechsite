@@ -54,7 +54,7 @@
     <li>The email contains a <strong>secure deletion link</strong></li>
   </ol>
   <blockquote>
-    <p><strong>⏰ Important</strong>: The deletion link expires after <strong>24 hours</strong> for security.</p>
+    <p><strong>Important</strong>: The deletion link expires after <strong>24 hours</strong> for security.</p>
   </blockquote>
 
   <h3>Step 3: Confirm Final Deletion</h3>
@@ -125,7 +125,7 @@
   <p>If you have questions about account deletion or need assistance:</p>
   <ul>
     <li><strong>Email Support</strong>: <a href="mailto:support@showvue.io">support@showvue.io</a></li>
-    <li>🆘 <strong>Help Center</strong>: Browse our FAQ and support articles</li>
+    <li><strong>Help Center</strong>: Browse our FAQ and support articles</li>
   </ul>
 
   <h2>Quick Access</h2>
