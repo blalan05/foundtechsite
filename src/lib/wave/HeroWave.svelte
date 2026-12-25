@@ -13,15 +13,12 @@
     moving = !reducedMotion.matches;
     let left = false;
 
-    // The text and the main button come first; the wave loads once the page is idle, or after 2 s on a busy computer.
-    const start = async () => {
+    afterFirstPicture(async () => {
       const { startWave } = await import("./field.js");
       if (left) return;
       wave = startWave(canvas, { moving });
       ready = wave !== null;
-    };
-    if ("requestIdleCallback" in window) requestIdleCallback(start, { timeout: 2000 });
-    else setTimeout(start, 200);
+    });
 
     const onPreferenceChange = () => setMoving(!reducedMotion.matches);
     reducedMotion.addEventListener("change", onPreferenceChange);
@@ -32,6 +29,25 @@
       wave?.destroy();
     };
   });
+
+  /**
+   * The text and the main button come first. The wave starts once they are on the screen and the page is idle,
+   * or 2 s later on a busy computer. Asking for WebGL any earlier can freeze the page for a third of a second,
+   * because a browser that has just opened is still starting its graphics process.
+   * @param {() => void} start
+   */
+  function afterFirstPicture(start) {
+    const whenIdle = () => {
+      if ("requestIdleCallback" in window) requestIdleCallback(start, { timeout: 2000 });
+      else setTimeout(start, 200);
+    };
+    if (!PerformanceObserver.supportedEntryTypes?.includes("paint")) return whenIdle();
+    new PerformanceObserver((paints, observer) => {
+      if (!paints.getEntriesByName("first-contentful-paint").length) return;
+      observer.disconnect();
+      whenIdle();
+    }).observe({ type: "paint", buffered: true });
+  }
 
   /** @param {boolean} value */
   function setMoving(value) {

@@ -89,8 +89,9 @@
 <CallToAction title="How can we help your company?" text="Tell us how you work today and what you'd like to be easier." />
 
 <style>
+  /* Moves to the next line whole, and breaks at its hyphen only when it is wider than the screen. */
   .unbroken {
-    white-space: nowrap;
+    display: inline-block;
   }
 
   .story {
