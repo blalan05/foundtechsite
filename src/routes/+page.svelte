@@ -1,170 +1,8 @@
 <script>
-  import {
-    PerspectiveCamera,
-    TextureLoader,
-    SpriteMaterial,
-    WebGLRenderer,
-    Sprite,
-    Scene,
-  } from "three";
-  import { onMount } from "svelte";
-  import spriteDot from "#lib/assets/Dot.webp";
   import jobsDashboard from "#lib/assets/JobsDashboard.webp";
   import jobSingle from "#lib/assets/JobSingle.webp";
   import SEOHead from "#lib/SEOHead.svelte";
-
-  onMount(async () => {
-    var SEPARATION = 150,
-      AMOUNTX = 72,
-      AMOUNTY = 12;
-
-    var parentContainer = document.querySelector(".hero-container-bg");
-    var container;
-    // @ts-ignore
-    var camera, scene, renderer;
-
-    // @ts-ignore
-    var particles,
-      particle,
-      count = 0;
-
-    var mouseX = 85,
-      mouseY = -342;
-
-    var windowHalfX = document.body.clientWidth / 2;
-    var windowHalfY = window.innerHeight / 2;
-
-    // Advance the animation by elapsed time so it runs at the same speed
-    // regardless of the display's refresh rate. 1 unit = one 60fps frame.
-    var lastTime = performance.now();
-
-    init();
-    animate();
-
-    function init() {
-      container = document.createElement("div");
-      // @ts-ignore
-      parentContainer.prepend(container);
-
-      camera = new PerspectiveCamera(
-        100,
-        document.body.clientWidth / (window.innerHeight - 68),
-        1,
-        3000,
-      );
-      camera.position.z = 1000;
-
-      scene = new Scene();
-
-      particles = new Array();
-
-      var map = new TextureLoader().load(spriteDot);
-      var material = new SpriteMaterial({ map });
-
-      var i = 0;
-
-      for (var ix = 0; ix < AMOUNTX; ix++) {
-        for (var iy = 0; iy < AMOUNTY; iy++) {
-          particle = particles[i++] = new Sprite(material);
-          particle.position.x = ix * SEPARATION - (AMOUNTX * SEPARATION) / 2;
-          particle.position.z = iy * SEPARATION - (AMOUNTY * SEPARATION) / 2;
-          scene.add(particle);
-        }
-      }
-
-      renderer = new WebGLRenderer({ alpha: true });
-      renderer.setSize(document.body.clientWidth, window.innerHeight - 68);
-      container.appendChild(renderer.domElement);
-
-      // document.addEventListener("mousemove", onDocumentMouseMove, false);
-      // document.addEventListener("touchstart", onDocumentTouchStart, false);
-      // document.addEventListener("touchmove", onDocumentTouchMove, false);
-
-      window.addEventListener("resize", onWindowResize, false);
-    }
-
-    function onWindowResize() {
-      windowHalfX = document.body.clientWidth / 2;
-      windowHalfY = document.body.clientHeight / 2;
-      // @ts-ignore
-      camera.aspect = document.body.clientWidth / (window.innerHeight - 68);
-      // @ts-ignore
-      camera.updateProjectionMatrix();
-
-      // @ts-ignore
-      renderer.setSize(document.body.clientWidth, window.innerHeight - 68);
-    }
-
-    //
-
-    // function onDocumentMouseMove(event) {
-    //   mouseX = event.clientX - windowHalfX;
-    //   mouseY = event.clientY - windowHalfY;
-    // }
-
-    // function onDocumentTouchStart(event) {
-    //   if (event.touches.length === 1) {
-    //     event.preventDefault();
-
-    //     mouseX = event.touches[0].pageX - windowHalfX;
-    //     mouseY = event.touches[0].pageY - windowHalfY;
-    //   }
-    // }
-
-    // function onDocumentTouchMove(event) {
-    //   if (event.touches.length === 1) {
-    //     event.preventDefault();
-
-    //     mouseX = event.touches[0].pageX - windowHalfX;
-    //     mouseY = event.touches[0].pageY - windowHalfY;
-    //   }
-    // }
-
-    //
-
-    function animate() {
-      requestAnimationFrame(animate);
-
-      var now = performance.now();
-      var delta = now - lastTime;
-      lastTime = now;
-      // Ignore long gaps (e.g. a backgrounded tab) so the wave doesn't jump.
-      var elapsed = Math.min(Math.max(delta, 0), 100) / (1000 / 60);
-
-      render(elapsed);
-    }
-
-    /** @param {number} elapsed */
-    function render(elapsed) {
-      var ease = 1 - Math.pow(1 - 0.05, elapsed);
-      // @ts-ignore
-      camera.position.x += (mouseX - camera.position.x) * ease;
-      // @ts-ignore
-      camera.position.y += (-mouseY - camera.position.y) * ease;
-      // @ts-ignore
-      camera.lookAt(scene.position);
-
-      var i = 0;
-
-      for (var ix = 0; ix < AMOUNTX; ix++) {
-        for (var iy = 0; iy < AMOUNTY; iy++) {
-          // @ts-ignore
-          particle = particles[i++];
-          particle.position.y =
-            Math.sin((ix + count) * 0.3) * 150 +
-            Math.sin((iy + count) * 0.5) * 150;
-          particle.scale.x = particle.scale.y =
-            (Math.sin((ix + count) * 0.3) + 1) * 8 +
-            (Math.sin((iy + count) * 0.5) + 1) * 8;
-        }
-      }
-
-      // @ts-ignore
-      renderer.render(scene, camera);
-
-      count += 0.05 * elapsed;
-    }
-  });
+  import HeroWave from "#lib/wave/HeroWave.svelte";
 </script>
 
 <SEOHead
@@ -175,7 +13,7 @@
 
 <div>
   <section class="hero-container">
-    <div class="hero-container-bg" style="overflow: hidden"></div>
+    <HeroWave />
     <div class="hero-content">
       <h1>
         <span>Affordable and intuitive</span> software tools reinforcing the foundations
@@ -434,11 +272,6 @@
     border-top-color: var(--green);
   }
 
-  .hero-container-bg {
-    position: absolute;
-    z-index: 15;
-  }
-
   .hero-content {
     display: flex;
     flex-direction: column;
@@ -450,7 +283,7 @@
     width: 90%;
     text-align: center;
     position: relative;
-    z-index: 21;
+    z-index: 1;
   }
 
   .hero-content p {
