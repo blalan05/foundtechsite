@@ -40,6 +40,11 @@
     align-items: start;
   }
 
+  .block,
+  .form {
+    min-width: 0;
+  }
+
   .block {
     display: grid;
     gap: 1.25rem;

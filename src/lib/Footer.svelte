@@ -82,6 +82,10 @@
     gap: 2.5rem;
   }
 
+  .company {
+    min-width: 0;
+  }
+
   .company img {
     width: 13.5rem;
     margin-bottom: 0.75rem;

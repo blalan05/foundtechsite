@@ -21,8 +21,8 @@
     menuButton.focus();
   }
 
-  /** Tapping the page closes the menu. @param {MouseEvent} event */
-  function onclick({ target }) {
+  /** Tapping the page, or tabbing on to it, closes the menu. @param {EventTarget | null} target */
+  function closeIfOutside(target) {
     if (open && target instanceof Node && !header.contains(target)) open = false;
   }
 
@@ -32,9 +32,9 @@
   const isInside = (href) => page.url.pathname.startsWith(href);
 </script>
 
-<svelte:window {onkeydown} {onclick} />
+<svelte:window {onkeydown} onclick={({ target }) => closeIfOutside(target)} />
 
-<header bind:this={header}>
+<header bind:this={header} onfocusout={({ relatedTarget }) => closeIfOutside(relatedTarget)}>
   <a class="logo" href="/">
     <img src={logo} alt="Foundational Technologies, home" width="250" height="50" />
   </a>
@@ -83,7 +83,7 @@
   }
 
   .logo {
-    flex-shrink: 0;
+    min-width: 0;
     line-height: 0;
   }
 
@@ -117,6 +117,7 @@
 
   .menu-button {
     display: none;
+    flex-shrink: 0;
     width: 2.75rem;
     height: 2.75rem;
     margin-right: -0.5rem;
@@ -135,6 +136,12 @@
     transition:
       transform 0.2s ease,
       opacity 0.2s ease;
+  }
+
+  @media (forced-colors: active) {
+    .bar {
+      background: ButtonText;
+    }
   }
 
   .open .bar:nth-of-type(2) {

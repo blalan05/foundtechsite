@@ -6,16 +6,21 @@
   ];
 </script>
 
-<ol>
-  {#each STEPS as step (step)}
-    <li>{step}</li>
-  {/each}
-</ol>
+<div>
+  <ol>
+    {#each STEPS as step (step)}
+      <li>{step}</li>
+    {/each}
+  </ol>
+</div>
 
 <style>
+  div {
+    container-type: inline-size;
+  }
+
   ol {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
     gap: 1rem 2rem;
     list-style: none;
     counter-reset: step;
@@ -38,5 +43,12 @@
     color: white;
     background: var(--blue);
     font-weight: 700;
+  }
+
+  /* One column or three, never two and one. It goes by its own width, because /contact shows it in a narrow column. */
+  @container (min-width: 42rem) {
+    ol {
+      grid-template-columns: repeat(3, 1fr);
+    }
   }
 </style>

@@ -142,6 +142,8 @@
   .field {
     display: flex;
     flex-direction: column;
+    /* Boxes side by side stay in line when one label needs two lines. */
+    justify-content: space-between;
     gap: 0.375rem;
   }
 
@@ -167,6 +169,8 @@
     color: inherit;
     background: white;
     font: inherit;
+    /* Leaves room for the label when the browser scrolls to an empty field. */
+    scroll-margin-top: 2.5rem;
   }
 
   textarea {

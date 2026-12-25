@@ -58,6 +58,12 @@ body {
 	line-height: 1.6;
 }
 
+/* With very large text, a long word or an email address breaks instead of pushing the page wider than the screen. */
+main,
+footer {
+	overflow-wrap: anywhere;
+}
+
 h1,
 h2,
 h3,
@@ -170,6 +176,20 @@ a {
 
 .button.secondary:hover {
 	background: #e8f3fa;
+}
+
+/* High contrast mode takes the fill away, and paper doesn't print it. */
+@media (forced-colors: active) {
+	.button {
+		border: 1px solid ButtonText;
+	}
+}
+
+@media print {
+	.brand-text {
+		background: none;
+		-webkit-text-fill-color: currentcolor;
+	}
 }
 
 .actions {

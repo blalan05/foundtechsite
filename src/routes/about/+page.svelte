@@ -42,7 +42,7 @@
 <Hero
   lead="Our focus is giving small businesses useful, efficient software. When you write to us, the people who build it answer."
 >
-  {#snippet title()}A <span class="brand-text">veteran-owned</span> software company in Appleton, Wisconsin{/snippet}
+  {#snippet title()}A <span class="brand-text unbroken">veteran-owned</span> software company in Appleton, Wisconsin{/snippet}
   <a class="button" href="/contact">Tell us what you need</a>
 </Hero>
 
@@ -89,6 +89,10 @@
 <CallToAction title="How can we help your company?" text="Tell us how you work today and what you'd like to be easier." />
 
 <style>
+  .unbroken {
+    white-space: nowrap;
+  }
+
   .story {
     display: grid;
     gap: 2.5rem clamp(2rem, 5vw, 4rem);

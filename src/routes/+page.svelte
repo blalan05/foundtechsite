@@ -165,7 +165,7 @@
   article :global(img) {
     display: block;
     width: 100%;
-    aspect-ratio: 16 / 10;
+    aspect-ratio: 1.65;
     object-fit: cover;
     object-position: top;
     margin-bottom: 0.5rem;

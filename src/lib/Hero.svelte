@@ -2,7 +2,7 @@
   /**
    * @type {{
    *   title: import('svelte').Snippet,
-   *   lead: string,
+   *   lead: string | import('svelte').Snippet,
    *   parent?: { href: string, label: string },
    *   children?: import('svelte').Snippet,
    *   backdrop?: import('svelte').Snippet,
@@ -22,7 +22,9 @@
       <a class="parent" href={parent.href}>{parent.label}</a>
     {/if}
     <h1>{@render title()}</h1>
-    <p class="lead">{lead}</p>
+    <p class="lead">
+      {#if typeof lead === "string"}{lead}{:else}{@render lead()}{/if}
+    </p>
     {#if children}
       <div class="actions">{@render children()}</div>
     {/if}
