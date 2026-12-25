@@ -21,6 +21,8 @@ const gtag = function () {
  */
 export function startAnalytics() {
 	if (!isLiveSite()) return;
+	// Our privacy policy rules out advertising use, so Google is told not to use visits for it.
+	gtag('consent', 'default', { ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied' });
 	gtag('js', new Date());
 	gtag('config', MEASUREMENT_ID);
 	const load = () => {

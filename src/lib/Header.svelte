@@ -5,6 +5,8 @@
   import { MAIN_LINKS } from "#lib/site.js";
 
   let open = $state(false);
+  /** @type {HTMLElement} */
+  let header;
   /** @type {HTMLButtonElement} */
   let menuButton;
 
@@ -19,15 +21,20 @@
     menuButton.focus();
   }
 
+  /** Tapping the page closes the menu. @param {MouseEvent} event */
+  function onclick({ target }) {
+    if (open && target instanceof Node && !header.contains(target)) open = false;
+  }
+
   /** @param {string} href */
   const isCurrent = (href) => page.url.pathname === href;
   /** @param {string} href */
   const isInside = (href) => page.url.pathname.startsWith(href);
 </script>
 
-<svelte:window {onkeydown} />
+<svelte:window {onkeydown} {onclick} />
 
-<header>
+<header bind:this={header}>
   <a class="logo" href="/">
     <img src={logo} alt="Foundational Technologies, home" width="250" height="50" />
   </a>

@@ -62,7 +62,7 @@
   method="POST"
   action="/thank-you"
   data-netlify="true"
-  data-netlify-honeypot="bot-field"
+  netlify-honeypot="bot-field"
   {onfocusin}
   {onsubmit}
 >
