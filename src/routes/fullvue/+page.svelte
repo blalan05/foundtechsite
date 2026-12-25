@@ -98,8 +98,8 @@
       />
     {/snippet}
     <p>
-      Jobs and people share one schedule, by the month, the week or the day, and late work stands out. When someone asks
-      what's next, the answer is on the screen.
+      Jobs and people share one schedule, by the month, the week or the day. Color it by status and late work shows in
+      red. When someone asks what's next, the answer is on the screen.
     </p>
   </Feature>
 
@@ -125,8 +125,8 @@
     <CardGrid cards={MODULES} />
     <p>
       There are more, from accounting to hiring. <a href="{FULLVUE_SITE}/modules">See every module on fullvue.io</a>.
-      Core is $1,500 a year for up to 10 employees. Each other module adds its own price, and
-      <a href="{FULLVUE_SITE}/pricing">they are all posted</a>. The trial needs no credit card.
+      Core is $1,500 a year for up to 10 employees. Most other modules add a yearly
+      price, and <a href="{FULLVUE_SITE}/pricing">those prices are posted</a>. For a few, such as email and texting, ask us. The trial needs no credit card.
     </p>
   </div>
 </section>

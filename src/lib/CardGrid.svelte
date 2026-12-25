@@ -8,7 +8,7 @@
   let { cards, heading = "h3" } = $props();
 </script>
 
-<ul style:--columns={cards.length % 3 === 0 ? 3 : 4}>
+<ul class={{ pairs: cards.length % 2 === 0, threes: cards.length % 3 === 0 }}>
   {#each cards as { title, text, href, label, badge } (title)}
     <li>
       <svelte:element this={heading} class="title">
@@ -24,13 +24,7 @@
 <style>
   ul {
     display: grid;
-    --gap: 1.25rem;
-    /* As many columns as fit, but never more than --columns, so no card is left alone on a row. */
-    grid-template-columns: repeat(
-      auto-fit,
-      minmax(min(100%, max(14.5rem, (100% - (var(--columns) - 1) * var(--gap)) / var(--columns))), 1fr)
-    );
-    gap: var(--gap);
+    gap: 1.25rem;
     list-style: none;
   }
 
@@ -56,5 +50,24 @@
   a {
     margin-top: auto;
     font-weight: 700;
+  }
+
+  /* Only column counts that divide the cards evenly, so none is left alone on a row. */
+  @media (min-width: 34rem) {
+    .pairs {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+
+  @media (min-width: 51rem) {
+    .threes {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  @media (min-width: 67rem) {
+    ul:not(.threes) {
+      grid-template-columns: repeat(4, 1fr);
+    }
   }
 </style>

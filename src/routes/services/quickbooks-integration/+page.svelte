@@ -45,9 +45,9 @@
     <section>
       <h2>Send invoices on from the job</h2>
       <p>
-        FullVue, the ERP we make, sends invoices, credit memos, bills and payments to QuickBooks Online when you tell it
-        to. It goes one way: nothing is pulled back, and your jobs and inventory stay in FullVue. Your accountant keeps
-        working in QuickBooks.
+        Once it's connected, FullVue, the ERP we make, sends invoices, credit memos, bills and payments to QuickBooks
+        Online as you work: invoices when you send them, bills and payments when you record them. It goes one way:
+        nothing is pulled back, and your jobs and inventory stay in FullVue. Your accountant keeps working in QuickBooks.
       </p>
       <p><a href="{FULLVUE_SITE}/integrations/quickbooks">How FullVue works with QuickBooks Online</a></p>
     </section>

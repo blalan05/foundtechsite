@@ -35,14 +35,14 @@
 </script>
 
 <SEOHead
-  title="Custom Inventory, QuickBooks & Hardware Projects | FoundTech"
+  title="Custom Software, Inventory & QuickBooks Projects | FoundTech"
   description="Custom inventory software, QuickBooks Online tools and hardware for small manufacturers and hands-on businesses, built in Appleton, Wisconsin. See recent projects."
 />
 
 <Hero
   lead="For small manufacturers, trades and other hands-on businesses that have outgrown their spreadsheets. Built in Appleton, Wisconsin, by the people you talk to."
 >
-  {#snippet title()}Software built around <span class="brand-text">how you work</span>{/snippet}
+  {#snippet title()}Custom software built around <span class="brand-text">how you work</span>{/snippet}
   <a class="button" href="/contact?topic=software">Tell us what you need</a>
   <a class="button secondary" href="#projects">See recent projects</a>
 </Hero>

@@ -13,7 +13,7 @@ npm run lint
 npm test         # the homepage wave's timing
 ```
 
-Node 22.17 or newer.
+Node 22.18 or newer.
 
 ## Where things are
 

@@ -12,17 +12,20 @@
 
 <section class="section">
   <div class="container layout">
-    <div class="intro">
+    <div class="block">
       <h1>Tell us what you <span class="brand-text">need</span></h1>
       <p class="lead">
         Software, a connection between systems, a device, or a question about FullVue or ShowVue. We're in Appleton,
         Wisconsin, and your message goes to the people who write the code.
       </p>
+    </div>
+    <!-- Before the rest of the text, so a phone shows it on the first screen. -->
+    <div class="form"><ContactForm /></div>
+    <div class="block">
       <h2>What happens next</h2>
       <HowItWorks />
       <p>Prefer email? Write to <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
     </div>
-    <ContactForm />
   </div>
 </section>
 
@@ -33,23 +36,26 @@
 
   .layout {
     display: grid;
-    gap: clamp(2rem, 5vw, 4rem);
+    gap: 2rem clamp(2rem, 5vw, 4rem);
     align-items: start;
   }
 
-  .intro {
+  .block {
     display: grid;
     gap: 1.25rem;
   }
 
   h2 {
-    margin-top: 0.75rem;
     font-size: 1.25rem;
   }
 
   @media (min-width: 60rem) {
     .layout {
-      grid-template-columns: 1fr 1.35fr;
+      grid-template: auto 1fr / 1fr 1.35fr;
+    }
+
+    .form {
+      grid-area: 1 / 2 / span 2;
     }
   }
 </style>

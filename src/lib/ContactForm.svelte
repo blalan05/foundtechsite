@@ -14,7 +14,8 @@
     { value: "other", label: "Something else" },
   ];
 
-  let topic = $state("");
+  /** Starts empty-handed, so Svelte keeps a choice made before this script arrived. @type {string | undefined} */
+  let topic = $state();
   let sending = $state(false);
   let failed = $state(false);
   let started = false;
@@ -22,7 +23,7 @@
   // Buttons around the site link here with ?topic=..., so visitors don't have to say it again.
   onMount(() => {
     const asked = new URLSearchParams(location.search).get("topic");
-    if (TOPICS.some(({ value }) => value === asked)) topic = asked ?? "";
+    if (!topic && TOPICS.some(({ value }) => value === asked)) topic = asked ?? "";
   });
 
   function onfocusin() {

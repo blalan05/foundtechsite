@@ -56,7 +56,7 @@
   {#snippet title()}<span class="brand-text">Custom software</span> for small businesses{/snippet}
   {#snippet backdrop()}<HeroWave />{/snippet}
   <a class="button" href="/contact">Tell us what you need</a>
-  <a class="button secondary" href="/services">See our work</a>
+  <a class="button secondary" href="/services#projects">See our work</a>
 </Hero>
 
 <section class="section container">

@@ -13,15 +13,15 @@
     moving = !reducedMotion.matches;
     let left = false;
 
-    // The text and the main button come first; the wave loads once the page is idle.
+    // The text and the main button come first; the wave loads once the page is idle, or after 2 s on a busy computer.
     const start = async () => {
       const { startWave } = await import("./field.js");
       if (left) return;
       wave = startWave(canvas, { moving });
       ready = wave !== null;
     };
-    const whenIdle = window.requestIdleCallback ?? ((/** @type {() => void} */ run) => setTimeout(run, 200));
-    whenIdle(start);
+    if ("requestIdleCallback" in window) requestIdleCallback(start, { timeout: 2000 });
+    else setTimeout(start, 200);
 
     const onPreferenceChange = () => setMoving(!reducedMotion.matches);
     reducedMotion.addEventListener("change", onPreferenceChange);

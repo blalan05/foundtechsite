@@ -185,8 +185,9 @@ export function startWave(canvas, { moving }) {
 
 	const sizes = new ResizeObserver(resize);
 	sizes.observe(canvas);
-	const visibility = new IntersectionObserver(([entry]) => {
-		onScreen = entry.isIntersecting;
+	const visibility = new IntersectionObserver((entries) => {
+		// A busy computer can report several changes at once. Only the newest is still true.
+		onScreen = entries[entries.length - 1].isIntersecting;
 		update();
 	});
 	visibility.observe(canvas);

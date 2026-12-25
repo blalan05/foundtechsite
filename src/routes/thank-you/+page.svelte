@@ -11,6 +11,6 @@
 
 <Hero lead="A real person will reply within one business day. If you don't hear from us, check your spam folder or email {EMAIL}.">
   {#snippet title()}Thanks, we got your <span class="brand-text">message</span>{/snippet}
-  <a class="button" href="/services">See our work</a>
+  <a class="button" href="/services#projects">See our work</a>
   <a class="button secondary" href="/fullvue">About FullVue</a>
 </Hero>
