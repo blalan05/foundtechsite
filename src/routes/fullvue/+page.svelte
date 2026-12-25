@@ -107,7 +107,7 @@
     {#snippet media()}
       <enhanced:img
         src="#lib/assets/fullvue/field.webp"
-        alt="A field record with the crew's travel and work times, materials and mileage"
+        alt="A finished field sheet for a trailer job, with the bolts, nuts and paint used and the delivery mileage"
         sizes="(min-width: 80rem) 34rem, (min-width: 52rem) 45vw, 92vw"
         loading="lazy"
       />

@@ -30,7 +30,7 @@
   .media :global(img) {
     display: block;
     width: 100%;
-    border-radius: var(--radius-large);
+    border-radius: var(--radius);
     box-shadow: var(--shadow);
   }
 
