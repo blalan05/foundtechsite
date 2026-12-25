@@ -142,7 +142,7 @@
     transform: translateY(-8px) rotate(-45deg);
   }
 
-  @media (max-width: 47.99rem) {
+  @media (max-width: 53.99rem) {
     .menu-button {
       display: block;
     }
