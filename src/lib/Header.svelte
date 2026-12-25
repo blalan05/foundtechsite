@@ -178,4 +178,27 @@
       margin-top: 1rem;
     }
   }
+
+  /* Without JavaScript the button can't open anything, so the menu is simply there, below the logo. */
+  @media (max-width: 53.99rem) and (scripting: none) {
+    header {
+      position: static;
+      flex-wrap: wrap;
+      height: auto;
+      padding-block: 0.75rem;
+    }
+
+    .menu-button {
+      display: none;
+    }
+
+    nav {
+      position: static;
+      display: block;
+      width: 100%;
+      max-height: none;
+      padding: 0;
+      box-shadow: none;
+    }
+  }
 </style>

@@ -109,8 +109,6 @@
   </div>
 
   <div class="wide send">
-    <button class="button" type="submit" aria-disabled={sending}>{sending ? "Sending…" : "Send message"}</button>
-    <p class="hint">Our <a href="/privacy-policy">privacy policy</a> says what we do with your details.</p>
     <div role="alert">
       {#if failed}
         <p class="failed">
@@ -119,6 +117,8 @@
         </p>
       {/if}
     </div>
+    <button class="button" type="submit" aria-disabled={sending}>{sending ? "Sending…" : "Send message"}</button>
+    <p class="hint">Our <a href="/privacy-policy">privacy policy</a> says what we do with your details.</p>
   </div>
 </form>
 
@@ -177,6 +177,14 @@
     flex-wrap: wrap;
     align-items: center;
     gap: 1rem;
+  }
+
+  [role="alert"] {
+    width: 100%;
+  }
+
+  [role="alert"]:empty {
+    display: contents;
   }
 
   .failed {
