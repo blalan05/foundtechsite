@@ -5,13 +5,12 @@
 
 <SEOHead
   title="Privacy Policy | FoundTech"
-  description="How Foundational Technologies LLC collects and handles personal data across foundtechsolutions.com and our products, including ShowVue. No data sales, no ad targeting."
-  path="/privacy-policy"
+  description="How FoundTech collects and handles personal data on foundtechsolutions.com and in our products, including ShowVue. No data sales, no ad targeting."
 />
 
-<div>
+<article class="prose">
   <h1>FoundTech Privacy Policy</h1>
-  <p class="doc-meta">
+  <p class="meta">
     <em>Version {LEGAL.privacyPolicy.version} &mdash; Effective {LEGAL.privacyPolicy.effective}</em>
   </p>
 
@@ -30,7 +29,7 @@
     including its text-messaging program.
   </p>
 
-  <h3>Two Different Roles</h3>
+  <h2>Two Different Roles</h2>
   <p>We handle data in two distinct roles, and your rights differ between them:</p>
   <p>
     <strong>Data we collect for ourselves.</strong> When you visit our websites, ask about our
@@ -48,7 +47,7 @@
     organization; we will forward any request we receive to them promptly.
   </p>
 
-  <h3>Personal Data We Collect</h3>
+  <h2>Personal Data We Collect</h2>
   <p><strong>Data you provide to us:</strong></p>
   <p style="padding-left: 1em;">
     a) <strong>Contact and quote requests:</strong> name, company, email, phone (optional), and your
@@ -78,7 +77,7 @@
     websites are used (pages visited, approximate location, device type). See Cookies below.
   </p>
 
-  <h3>How We Use Personal Data</h3>
+  <h2>How We Use Personal Data</h2>
   <p>We use the data above to:</p>
   <p style="padding-left: 1em;">a) provide, secure, and troubleshoot our websites, services, and
   products, including operating ShowVue workspaces and accounts;</p>
@@ -95,7 +94,7 @@
     combine it with data purchased from third parties.
   </p>
 
-  <h3>When We Share Personal Data</h3>
+  <h2>When We Share Personal Data</h2>
   <p>
     We share personal data only with: service providers who process it on our behalf under contract,
     limited to what their role requires &mdash; website hosting and form processing (Netlify),
@@ -113,7 +112,7 @@
     FoundTech does not receive or store payment card numbers.
   </p>
 
-  <h3>ShowVue Accounts, Patrons, and Families</h3>
+  <h2>ShowVue Accounts, Patrons, and Families</h2>
   <p>
     ShowVue is used by theaters to run their operations, and by their members and patrons to
     participate, volunteer, and buy tickets. Your relationship for shows, tickets, refunds, and
@@ -134,7 +133,7 @@
     anonymized form (your name is replaced) so theaters&rsquo; production records stay intact.
   </p>
 
-  <h3>Children</h3>
+  <h2>Children</h2>
   <p>
     Our websites are intended for businesses and organizations and are not directed to children. In
     ShowVue, a parent or guardian can create and manage accounts for children in a cast through
@@ -146,7 +145,7 @@
     will delete it.
   </p>
 
-  <h3>Cookies and Analytics</h3>
+  <h2>Cookies and Analytics</h2>
   <p>
     Our websites use a small number of cookies and similar technologies: Google Analytics cookies
     that help us understand aggregate site usage, and any cookies strictly necessary for a page to
@@ -158,7 +157,7 @@
     such a signal would need to switch off.
   </p>
 
-  <h3>Accessing, Updating, or Deleting Your Personal Information</h3>
+  <h2>Accessing, Updating, or Deleting Your Personal Information</h2>
   <p>
     You may request access to, correction of, or deletion of the personal data we hold about you, or
     a copy of it in a portable format, by emailing
@@ -170,7 +169,7 @@
     billing, and tax reporting.
   </p>
 
-  <h3>Data Retention</h3>
+  <h2>Data Retention</h2>
   <p>
     We keep personal data only as long as it is reasonably needed for the purposes above: inquiry
     and prospect data until you ask us to delete it or it is no longer useful; ShowVue account data
@@ -179,7 +178,7 @@
     we are legally required to keep.
   </p>
 
-  <h3>How We Protect Personal Data</h3>
+  <h2>How We Protect Personal Data</h2>
   <p>
     We take security seriously and apply measures appropriate to the sensitivity of the data,
     including encryption of data in transit, access controls limiting who at FoundTech can reach
@@ -189,7 +188,7 @@
     applicable law.
   </p>
 
-  <h3>Policy Updates</h3>
+  <h2>Policy Updates</h2>
   <p>
     We may update this Privacy Policy from time to time to clarify it, to reflect changes to our
     practices, or to comply with legal obligations. The version and effective date at the top of
@@ -198,34 +197,11 @@
     of prior versions are available on request.
   </p>
 
-  <h3>Contact Us</h3>
+  <h2>Contact Us</h2>
   <p>
     For privacy questions or requests, email
     <a href="mailto:sales@foundtechsolutions.com">sales@foundtechsolutions.com</a> or use our
     <a href="/contact">contact form</a>. Foundational Technologies, LLC is based in Appleton,
     Wisconsin.
   </p>
-</div>
-
-<style>
-  div {
-    margin: 0 auto;
-    max-width: 90%;
-  }
-  p {
-    font-size: 18px;
-    margin: 0.8em 0;
-  }
-  h3 {
-    font-size: 22px;
-    margin: 1em 0;
-  }
-  .doc-meta {
-    margin-top: -0.4em;
-  }
-  @media (min-width: 1000px) {
-    div {
-      max-width: 940px;
-    }
-  }
-</style>
+</article>

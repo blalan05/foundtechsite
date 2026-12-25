@@ -1,18 +1,7 @@
-// See https://kit.svelte.dev/docs/types#app
-// for information about these interfaces
 declare global {
-	namespace App {
-		// interface Error {}
-		// interface Locals {}
-		// interface PageData {}
-		// interface Platform {}
-	}
-
-	namespace svelteHTML {
-		interface HTMLAttributes<T> {
-			'netlify-honeypot'?: string;
-			netlify?: boolean | string;
-		}
+	interface Window {
+		/** The queue Google Analytics reads. */
+		dataLayer?: unknown[];
 	}
 }
 

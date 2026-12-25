@@ -11,9 +11,12 @@ export default ts.config(
 		languageOptions: {
 			globals: {
 				...globals.browser,
-				...globals.node,
-				gtag: 'readonly'
+				...globals.node
 			}
+		},
+		rules: {
+			// The site sits at the root of its domain, so plain links are right, and the build fails on one that leads nowhere.
+			'svelte/no-navigation-without-resolve': ['error', { ignoreLinks: true }]
 		}
 	},
 	{

@@ -6,14 +6,12 @@
 <SEOHead
   title="ShowVue Early Access Agreement | FoundTech"
   description="The agreement that governs early access to ShowVue, FoundTech's theater management software."
-  path="/products/show-vue/terms-of-service"
-  noindex={true}
 />
 
-<article>
+<article class="prose">
   <section>
-    <h2>ShowVue Early Access Agreement</h2>
-    <p class="doc-meta">
+    <h1>ShowVue Early Access Agreement</h1>
+    <p class="meta">
       <em>Version {LEGAL.showvueEarlyAccess.version} &mdash; Effective {LEGAL.showvueEarlyAccess.effective}</em>
     </p>
 
@@ -43,7 +41,7 @@
       <a href="/privacy-policy">Privacy Policy</a>.
     </p>
 
-    <h3>1. Definitions</h3>
+    <h2>1. Definitions</h2>
     <p>
       &ldquo;<strong>Service</strong>&rdquo; means ShowVue, our cloud-hosted theater management
       software &mdash; including season planning, casting and scheduling, ticketing, concessions,
@@ -85,7 +83,7 @@
       applicable to a party&rsquo;s processing of personal data under this Agreement.
     </p>
 
-    <h3>2. Early Access Program</h3>
+    <h2>2. Early Access Program</h2>
     <p>
       2.1 <strong>Free of charge.</strong> During the Early Access Period, the Service is provided
       at no charge, and Customer owes no fees under this Agreement. Payment processing fees charged
@@ -111,7 +109,7 @@
       a subscription.
     </p>
 
-    <h3>3. Access and Use</h3>
+    <h2>3. Access and Use</h2>
     <p>
       3.1 <strong>Right to use.</strong> For the duration of this Agreement, we grant Customer a
       non-exclusive, non-transferable right for its Staff Users to access and use the Service for
@@ -154,7 +152,7 @@
       once the cause is resolved.
     </p>
 
-    <h3>4. Our Services</h3>
+    <h2>4. Our Services</h2>
     <p>
       4.1 <strong>Provision of the Service.</strong> We will host and operate Customer&rsquo;s
       Workspace and use commercially reasonable efforts to keep the Service available, to remedy
@@ -178,7 +176,7 @@
       during low-usage hours.
     </p>
 
-    <h3>5. Patron Accounts and Payments</h3>
+    <h2>5. Patron Accounts and Payments</h2>
     <p>
       5.1 <strong>Patrons are Customer&rsquo;s audience.</strong> Patron accounts exist so
       Customer&rsquo;s community can interact with Customer. The relationship for shows, tickets,
@@ -209,7 +207,7 @@
       requirements).
     </p>
 
-    <h3>6. Customer Data and Intellectual Property</h3>
+    <h2>6. Customer Data and Intellectual Property</h2>
     <p>
       6.1 <strong>Your data is yours.</strong> Customer owns all right, title, and interest in
       Customer Data. Customer grants us a non-exclusive, worldwide license to host, copy, process,
@@ -234,7 +232,7 @@
       sell Customer Data.
     </p>
 
-    <h3>7. Data Protection</h3>
+    <h2>7. Data Protection</h2>
     <p>
       7.1 <strong>Roles.</strong> The parties acknowledge that Customer Data may contain personal
       data &mdash; including cast, crew, member, and Patron information &mdash; for which Customer
@@ -283,7 +281,7 @@
       Customer.
     </p>
 
-    <h3>8. Confidentiality</h3>
+    <h2>8. Confidentiality</h2>
     <p>
       8.1 <strong>Definition.</strong> &ldquo;Confidential Information&rdquo; means all information
       disclosed by one party (the &ldquo;Disclosing Party&rdquo;) to the other (the &ldquo;Receiving
@@ -304,7 +302,7 @@
       notice of the compelled disclosure to the extent legally permitted.
     </p>
 
-    <h3>9. Term and Termination</h3>
+    <h2>9. Term and Termination</h2>
     <p>
       9.1 <strong>Term.</strong> This Agreement begins when accepted and continues until the end of
       the Early Access Period (including any transition under Section 2.4) or until terminated.
@@ -327,7 +325,7 @@
       12, 16, and 17 survive termination of this Agreement.
     </p>
 
-    <h3>10. Warranties and Disclaimers</h3>
+    <h2>10. Warranties and Disclaimers</h2>
     <p>
       10.1 <strong>Mutual warranty.</strong> Each party warrants that it has the legal power and
       authority to enter into this Agreement.
@@ -347,7 +345,7 @@
       them and for its own compliance, including nonprofit accounting and reporting obligations.
     </p>
 
-    <h3>11. Limitation of Liability</h3>
+    <h2>11. Limitation of Liability</h2>
     <p>
       11.1 <strong>Cap.</strong> TO THE MAXIMUM EXTENT PERMITTED BY LAW, THE AGGREGATE LIABILITY OF
       EACH PARTY, TOGETHER WITH ITS AFFILIATES, ARISING OUT OF OR RELATED TO THIS AGREEMENT WILL NOT
@@ -372,7 +370,7 @@
       cannot be limited under applicable law.
     </p>
 
-    <h3>12. Indemnification</h3>
+    <h2>12. Indemnification</h2>
     <p>
       12.1 <strong>By Customer.</strong> Customer will defend and indemnify FoundTech against any
       third-party claim, and resulting damages, costs, and reasonable attorneys&rsquo; fees finally
@@ -395,7 +393,7 @@
       to be part of the paid subscription agreement at general availability.
     </p>
 
-    <h3>13. Publicity</h3>
+    <h2>13. Publicity</h2>
     <p>
       Except where notified otherwise in writing, each party grants the other a non-transferable,
       non-exclusive, royalty-free, worldwide license to reproduce and display the other
@@ -404,14 +402,14 @@
       this license at any time by written notice.
     </p>
 
-    <h3>14. Force Majeure</h3>
+    <h2>14. Force Majeure</h2>
     <p>
       Neither party is liable for delay or failure to perform caused by circumstances beyond its
       reasonable control, such as governmental action, fire, strike, war, flood, accident, epidemic,
       embargo, or failure of third-party infrastructure, for as long as the cause exists.
     </p>
 
-    <h3>15. Changes to this Agreement</h3>
+    <h2>15. Changes to this Agreement</h2>
     <p>
       15.1 We may update this Agreement from time to time. Each version is identified by the version
       number and effective date at the top of this page, and archived copies of prior versions are
@@ -426,7 +424,7 @@
       apply retroactively.
     </p>
 
-    <h3>16. Governing Law and Venue</h3>
+    <h2>16. Governing Law and Venue</h2>
     <p>
       This Agreement is governed by the laws of the State of Wisconsin, without regard to its
       conflict-of-law rules, and the United Nations Convention on Contracts for the International
@@ -437,7 +435,7 @@
       RIGHT TO A JURY TRIAL IN ANY SUCH DISPUTE.
     </p>
 
-    <h3>17. General Provisions</h3>
+    <h2>17. General Provisions</h2>
     <p>
       17.1 <strong>Entire agreement.</strong> This Agreement, together with any documents expressly
       incorporated by reference, is the entire agreement between the parties regarding early access
@@ -477,30 +475,3 @@
     </p>
   </section>
 </article>
-
-<style>
-  article {
-    margin: 0 auto;
-    max-width: 90%;
-  }
-  p,
-  li {
-    font-size: 18px;
-    margin: 0.8em 0;
-  }
-  h3 {
-    font-size: 22px;
-    margin: 1.4em 0 0.8em;
-  }
-  .doc-meta {
-    margin-top: -0.4em;
-  }
-  ol {
-    padding-left: 1.4em;
-  }
-  @media (min-width: 1000px) {
-    article {
-      max-width: 940px;
-    }
-  }
-</style>

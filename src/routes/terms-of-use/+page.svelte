@@ -5,13 +5,12 @@
 
 <SEOHead
   title="Terms of Use | FoundTech"
-  description="Plain-English terms for using foundtechsolutions.com. FoundTech products are governed by their own agreements, including the ShowVue Early Access Agreement and the FullVue Subscription Agreement."
-  path="/terms-of-use"
+  description="Plain-English terms for using foundtechsolutions.com. FullVue and ShowVue have their own agreements."
 />
 
-<div>
+<article class="prose">
   <h1>Website Terms of Use</h1>
-  <p class="doc-meta">
+  <p class="meta">
     <em>Version {LEGAL.termsOfUse.version} &mdash; Effective {LEGAL.termsOfUse.effective}</em>
   </p>
 
@@ -32,7 +31,7 @@
     product. Our <a href="/privacy-policy">Privacy Policy</a> describes how we handle personal data.
   </p>
 
-  <h3>1. Use of the Site</h3>
+  <h2>1. Use of the Site</h2>
   <p>
     You may view, download, and print content from the Site for evaluating and doing business with
     FoundTech. You agree not to: use the Site for any unlawful purpose; interfere with or disrupt
@@ -42,7 +41,7 @@
     search engines indexing the Site.
   </p>
 
-  <h3>2. Content and Trademarks</h3>
+  <h2>2. Content and Trademarks</h2>
   <p>
     All content on the Site &mdash; text, graphics, logos, icons, images, and software &mdash; is
     the property of FoundTech or its licensors and is protected by copyright, trademark, and other
@@ -53,7 +52,7 @@
     agreement or engagement agreement.
   </p>
 
-  <h3>3. Submissions</h3>
+  <h2>3. Submissions</h2>
   <p>
     Personal data you submit through Site forms is handled as described in our
     <a href="/privacy-policy">Privacy Policy</a>. If you send us ideas, suggestions, or feedback
@@ -61,13 +60,13 @@
     obligation.
   </p>
 
-  <h3>4. Third-Party Links</h3>
+  <h2>4. Third-Party Links</h2>
   <p>
     The Site may link to third-party websites. They are not under our control, we are not
     responsible for their content or practices, and a link does not imply endorsement.
   </p>
 
-  <h3>5. Disclaimer</h3>
+  <h2>5. Disclaimer</h2>
   <p>
     THE SITE AND ITS CONTENT ARE PROVIDED &ldquo;AS IS&rdquo; AND &ldquo;AS AVAILABLE,&rdquo;
     WITHOUT WARRANTIES OF ANY KIND, WHETHER EXPRESS, IMPLIED, OR STATUTORY, INCLUDING IMPLIED
@@ -75,7 +74,7 @@
     WARRANT THAT THE SITE WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF HARMFUL COMPONENTS.
   </p>
 
-  <h3>6. Limitation of Liability</h3>
+  <h2>6. Limitation of Liability</h2>
   <p>
     TO THE MAXIMUM EXTENT PERMITTED BY LAW, FOUNDTECH&rsquo;S AGGREGATE LIABILITY ARISING OUT OF OR
     RELATING TO THE SITE OR THESE TERMS OF USE WILL NOT EXCEED ONE HUNDRED U.S. DOLLARS (USD 100),
@@ -84,7 +83,7 @@
     product&rsquo;s agreement.
   </p>
 
-  <h3>7. Changes to these Terms</h3>
+  <h2>7. Changes to these Terms</h2>
   <p>
     We may update these Terms of Use from time to time. The version and effective date at the top of
     this page identify the current terms, and we will post material changes prominently on the Site
@@ -92,7 +91,7 @@
     acceptance of it. Archived copies of prior versions are available on request.
   </p>
 
-  <h3>8. Governing Law and Venue</h3>
+  <h2>8. Governing Law and Venue</h2>
   <p>
     These Terms of Use are governed by the laws of the State of Wisconsin, without regard to its
     conflict-of-law rules. Any dispute arising out of or relating to the Site or these Terms of Use
@@ -101,34 +100,11 @@
     the personal jurisdiction and venue of those courts.
   </p>
 
-  <h3>9. Contact</h3>
+  <h2>9. Contact</h2>
   <p>
     Questions about these Terms of Use can be sent to
     <a href="mailto:sales@foundtechsolutions.com">sales@foundtechsolutions.com</a> or through our
     <a href="/contact">contact form</a>. Foundational Technologies, LLC is based in Appleton,
     Wisconsin.
   </p>
-</div>
-
-<style>
-  div {
-    margin: 0 auto;
-    max-width: 90%;
-  }
-  p {
-    font-size: 18px;
-    margin: 0.8em 0;
-  }
-  h3 {
-    font-size: 22px;
-    margin: 1em 0;
-  }
-  .doc-meta {
-    margin-top: -0.4em;
-  }
-  @media (min-width: 1000px) {
-    div {
-      max-width: 940px;
-    }
-  }
-</style>
+</article>
