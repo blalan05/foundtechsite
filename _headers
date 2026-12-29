@@ -1,5 +1,10 @@
+# src/hooks.server.js sends the same four for the pages Netlify doesn't serve from a file.
 /*
   X-Content-Type-Options: nosniff
   X-Frame-Options: SAMEORIGIN
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# A partner may show this page inside their own site. Browsers follow this line over X-Frame-Options.
+/vtbiocca
+  Content-Security-Policy: frame-ancestors *

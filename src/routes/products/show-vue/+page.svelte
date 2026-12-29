@@ -1,18 +1,30 @@
 <script>
+  import CallToAction from "#lib/CallToAction.svelte";
+  import Hero from "#lib/Hero.svelte";
   import SEOHead from "#lib/SEOHead.svelte";
 </script>
 
 <SEOHead
-  title="ShowVue Theater Management Software — Coming Soon | FoundTech"
-  description="ShowVue centralizes production management, box office, concessions, and rentals for small theaters. In active development—coming soon."
-  path="/products/show-vue"
+  title="ShowVue: Community Theater Management Software | FoundTech"
+  description="ShowVue brings season planning, casting, box office, concessions and rentals together for community and small professional theaters. In early access."
+  crumbs={[
+    { name: "Products", path: "/products" },
+    { name: "ShowVue", path: "/products/show-vue" },
+  ]}
 />
 
-<div>
-  <h1>ShowVue <span class="coming-soon-badge">Coming soon</span></h1>
+<Hero
+  parent={{ href: "/products", label: "Products" }}
+  lead="Management software for community and small professional theaters, from the first show proposal to closing the books."
+>
+  {#snippet title()}<span class="brand-text">ShowVue</span> <span class="badge">Early access</span>{/snippet}
+  <a class="button" href="/contact?topic=showvue">Ask about early access</a>
+</Hero>
+
+<article class="prose">
 
   <p class="dev-note">
-    ShowVue is in active development and not yet available. The features below are built and in internal testing; items marked in progress are still being finished. Reach out via our contact page if you'd like early access when it launches.
+    ShowVue is in early access and still being developed. The features below are built and being tested; items marked in progress are still being finished. Early access is covered by the <a href="/products/show-vue/terms-of-service">ShowVue Early Access Agreement</a>.
   </p>
 
   <p>ShowVue is a web-based management app for community and small professional theaters. It pulls the work that usually lives in spreadsheets, email threads, and a half-dozen separate tools into one place: picking your season, casting and scheduling, selling tickets, running concessions, renting out costumes and props, and keeping the books. It is built around how volunteer-run theaters actually operate — board votes on show proposals, one shared member roster, and a treasurer who is not an accountant.</p>
@@ -55,69 +67,34 @@
   <p>Every show gets a budget with expense and revenue tracking. Behind that sits a full set of books: a double-entry ledger designed for volunteer treasurers, with plain-language entry wizards, bank accounts and a check register, donation tracking, and reports on a cash or accrual basis. Ticket, concession, and rental activity posts to the ledger automatically.</p>
 
   <h2>Your patrons and your public page</h2>
-  <p>Each theater gets a public page with its shows, tickets, auditions, volunteer opportunities, and rentals. Patrons can look up orders, print tickets, and request refunds; members sign in with email or a Google or Facebook account, and families can manage accounts for kids in the cast.</p>
+  <p>Each theater gets a public page with its shows, tickets, auditions, volunteer opportunities, and rentals. Patrons can look up orders, print tickets, and request refunds; members sign in with email or a Google account, and families can manage accounts for kids in the cast.</p>
 
   <h2>In progress</h2>
   <p>A few pieces are built but still being finished and tested: email newsletters and contact lists for patron outreach, assigned seating charts, and a public board-of-directors page. We'll update this page as they land.</p>
 
   <p>
-    Interested in early access when ShowVue launches? <a href="/contact">Reach out</a> and tell us about your
-    theater.
+    Need a camera or a display for your theater? <a href="/services/hardware">See the theater camera we built</a>.
   </p>
-</div>
+</article>
+
+<CallToAction
+  title="Would ShowVue suit your theater?"
+  text="Tell us how many shows you put on and what you use to run them today."
+  topic="showvue"
+  label="Ask about early access"
+/>
 
 <style>
-  div {
-    max-width: 760px;
-    margin: 0 auto;
-    padding: 2em 1.5em 4em;
-  }
-
-  h1 {
-    font-size: 2.2rem;
-    font-weight: bold;
-  }
-
-  h2 {
-    font-size: 1.4rem;
-    font-weight: bold;
-    margin-top: 1.6em;
-  }
-
-  p {
-    margin: 0.8em 0;
-    line-height: 1.6;
-  }
-
-  ul {
-    list-style: disc;
-    padding-left: 1.4em;
-    margin: 0.6em 0;
-  }
-
-  li {
-    margin: 0.3em 0;
-    line-height: 1.5;
-  }
-
-  .coming-soon-badge {
-    display: inline-block;
-    font-size: 0.5em;
-    font-weight: bold;
-    text-transform: uppercase;
-    letter-spacing: 0.05em;
-    color: white;
-    background-color: var(--blue);
-    border-radius: 999px;
-    padding: 0.3em 1em;
-    vertical-align: middle;
-    margin-left: 0.5em;
-  }
-
   .dev-note {
-    border: 1px solid var(--blue);
-    border-radius: 8px;
-    padding: 1em 1.25em;
-    background-color: #eef4fb;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid var(--blue);
+    border-radius: var(--radius);
+    background: #eaf5fb;
+  }
+
+  .badge {
+    font-size: 1rem;
+    vertical-align: middle;
+    -webkit-text-fill-color: white;
   }
 </style>
