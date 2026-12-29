@@ -1,35 +1,35 @@
-<svelte:head>
-  <title>ShowVue Account Deletion Guide | FoundTech</title>
-  <meta name="robots" content="noindex" />
-</svelte:head>
+<script>
+  import SEOHead from "#lib/SEOHead.svelte";
+</script>
 
-<article>
+<SEOHead
+  title="ShowVue Account Deletion Guide | FoundTech"
+  description="How to delete your ShowVue account, step by step, and what is removed or kept."
+/>
+
+<article class="prose">
   <h1>Account Deletion Guide</h1>
   
   <div class="warning-box">
-    <h2>⚠️ Important Notice</h2>
+    <h2>Important Notice</h2>
     <p><strong>Account deletion is permanent and cannot be undone.</strong> All your personal data will be permanently removed from ShowVue. Please read this guide carefully before proceeding.</p>
   </div>
-
-  <hr>
 
   <h2>What Gets Deleted</h2>
   <p>When you delete your account, the following information will be <strong>permanently removed</strong>:</p>
   <ul>
-    <li>✅ <strong>Personal Profile</strong>: Name, email, contact information, profile picture, bio</li>
-    <li>✅ <strong>Login Information</strong>: Password, login sessions, connected social accounts</li>
-    <li>✅ <strong>Notification Preferences</strong>: Email and push notification settings</li>
-    <li>✅ <strong>Uploaded Files</strong>: Profile pictures, documents, and uploaded files</li>
+    <li><strong>Personal Profile</strong>: Name, email, contact information, profile picture, bio</li>
+    <li><strong>Login Information</strong>: Password, login sessions, connected social accounts</li>
+    <li><strong>Notification Preferences</strong>: Email and push notification settings</li>
+    <li><strong>Uploaded Files</strong>: Profile pictures, documents, and uploaded files</li>
   </ul>
 
   <h2>What Remains (Anonymized)</h2>
   <p>To preserve show history, some information will remain but be <strong>anonymized</strong>:</p>
   <ul>
-    <li>📋 <strong>Show Participation Records</strong>: Your roles in shows remain for historical records, but your name is replaced with "User account deleted"</li>
-    <li>🎭 <strong>Show and Event Data</strong>: Shows, events, and performance information remain intact for other users</li>
+    <li><strong>Show Participation Records</strong>: Your roles in shows remain for historical records, but your name is replaced with "User account deleted"</li>
+    <li><strong>Show and Event Data</strong>: Shows, events, and performance information remain intact for other users</li>
   </ul>
-
-  <hr>
 
   <h2>Step-by-Step Instructions</h2>
 
@@ -54,7 +54,7 @@
     <li>The email contains a <strong>secure deletion link</strong></li>
   </ol>
   <blockquote>
-    <p><strong>⏰ Important</strong>: The deletion link expires after <strong>24 hours</strong> for security.</p>
+    <p><strong>Important</strong>: The deletion link expires after <strong>24 hours</strong> for security.</p>
   </blockquote>
 
   <h3>Step 3: Confirm Final Deletion</h3>
@@ -66,7 +66,7 @@
     <li>Click <strong>"Permanently Delete Account"</strong></li>
   </ol>
   <blockquote>
-    <p><strong>🚨 Final Warning</strong>: After clicking this button, your account cannot be recovered.</p>
+    <p><strong>Final Warning</strong>: After clicking this button, your account cannot be recovered.</p>
   </blockquote>
 
   <h3>Step 4: Account Deleted</h3>
@@ -76,8 +76,6 @@
     <li>All your personal data has been <strong>permanently removed</strong></li>
     <li>You can <strong>no longer log in</strong> with your old credentials</li>
   </ol>
-
-  <hr>
 
   <h2>Troubleshooting</h2>
 
@@ -115,131 +113,51 @@
     <li>To use ShowVue again, you'll need to <strong>create a new account</strong></li>
   </ul>
 
-  <hr>
-
   <h2>Alternatives to Account Deletion</h2>
   <p>Before deleting your account, consider these alternatives:</p>
   <ul>
-    <li>👁️ <strong>Deactivate Account</strong>: Temporarily disable your account while keeping your data safe (contact support)</li>
-    <li>🔧 <strong>Update Privacy Settings</strong>: Adjust what information is visible to other users</li>
-    <li>🔕 <strong>Disable Notifications</strong>: Turn off all email and push notifications in your settings</li>
+    <li><strong>Deactivate Account</strong>: Temporarily disable your account while keeping your data safe (contact support)</li>
+    <li><strong>Update Privacy Settings</strong>: Adjust what information is visible to other users</li>
+    <li><strong>Disable Notifications</strong>: Turn off all email and push notifications in your settings</li>
   </ul>
-
-  <hr>
 
   <h2>Need Help?</h2>
   <p>If you have questions about account deletion or need assistance:</p>
   <ul>
-    <li>📧 <strong>Email Support</strong>: support@showvue.io</li>
-    <li>🆘 <strong>Help Center</strong>: Browse our FAQ and support articles</li>
+    <li><strong>Email Support</strong>: <a href="mailto:support@showvue.io">support@showvue.io</a></li>
+    <li><strong>Help Center</strong>: Browse our FAQ and support articles</li>
   </ul>
-
-  <hr>
 
   <h2>Quick Access</h2>
   <ul>
     <li><strong>Delete Account</strong>: Go to Account Settings inside the ShowVue app</li>
     <li><strong>Help Center</strong>: Browse the FAQ and support articles inside the ShowVue app</li>
-    <li><strong>Contact Support</strong>: Email support@showvue.io</li>
+    <li><strong>Contact Support</strong>: Email <a href="mailto:support@showvue.io">support@showvue.io</a></li>
   </ul>
-
-  <hr>
 
   <p><em>Last updated: December 19th, 2024</em></p>
 </article>
 
 <style>
-  article {
-    margin: 0 auto;
-    max-width: 90%;
-    line-height: 1.6;
-  }
-  
-  h1 {
-    font-size: 2.5em;
-    margin-bottom: 0.5em;
-    color: var(--blue);
-  }
-  
-  h2 {
-    font-size: 1.8em;
-    margin: 1.5em 0 0.8em 0;
-    color: var(--blue);
-  }
-  
-  h3 {
-    font-size: 1.4em;
-    margin: 1.2em 0 0.6em 0;
-    color: var(--green);
-  }
-  
-  p {
-    font-size: 18px;
-    margin: 0.8em 0;
-  }
-  
-  ul, ol {
-    font-size: 18px;
-    margin: 0.8em 0;
-    padding-left: 1.5em;
-  }
-  
-  li {
-    margin: 0.4em 0;
-  }
-  
-  blockquote {
-    background-color: #f8f9fa;
-    border-left: 4px solid var(--lightblue);
-    margin: 1em 0;
-    padding: 1em 1.5em;
-    font-style: italic;
-  }
-  
-  blockquote p {
-    margin: 0;
-  }
-  
+  blockquote,
   .warning-box {
-    background-color: #fff3cd;
-    border: 1px solid #ffeaa7;
-    border-radius: 8px;
-    padding: 1.5em;
-    margin: 1.5em 0;
+    margin: 1.25rem 0;
+    padding: 0.5rem 1.25rem 1.25rem;
+    border-radius: var(--radius);
   }
-  
+
+  blockquote {
+    border-left: 4px solid var(--lightblue);
+    background: #f1f7fb;
+  }
+
+  .warning-box {
+    border: 1px solid #ecd58a;
+    color: #5c4400;
+    background: #fff6d9;
+  }
+
   .warning-box h2 {
-    color: #856404;
-    margin-top: 0;
-  }
-  
-  .warning-box p {
-    color: #856404;
-    margin-bottom: 0;
-  }
-  
-  hr {
-    border: none;
-    border-top: 2px solid var(--lightblue);
-    margin: 2em 0;
-  }
-  
-  a {
-    color: var(--blue);
-    text-decoration: none;
-  }
-  
-  a:hover {
-    text-decoration: underline;
-  }
-  
-  strong {
-    font-weight: 600;
-  }
-  
-  @media (min-width: 1000px) {
-    article {
-      max-width: 940px;
-    }
+    margin-top: 0.75rem;
   }
 </style>

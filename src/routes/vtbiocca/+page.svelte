@@ -1,28 +1,50 @@
-<svelte:head>
-  <title>FoundTech | Demo Video</title>
-  <meta name="robots" content="noindex" />
-</svelte:head>
+<script>
+  import SEOHead from "#lib/SEOHead.svelte";
+  import { FULLVUE_SITE } from "#lib/site.js";
 
-<div>
-  <div class="vid_container">
-    <iframe width="100%" height="100%" src="https://www.youtube.com/embed/nG3_eaMSI2w?si=ea4L59q9br_RGRGq" title="YouTube video player" frameborder="0" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  let playing = $state(false);
+</script>
+
+<SEOHead title="FullVue Overview Webinar | FoundTech" description="A recorded overview of FullVue from January 2024." />
+
+<section class="section container">
+  <h1>FullVue overview webinar</h1>
+  <p>
+    Recorded in January 2024. FullVue has changed since then; <a href={FULLVUE_SITE}>see it as it is today at fullvue.io</a>.
+  </p>
+  <div class="video">
+    {#if playing}
+      <iframe
+        src="https://www.youtube-nocookie.com/embed/nG3_eaMSI2w?autoplay=1"
+        title="FullVue Overview Webinar"
+        allow="autoplay; encrypted-media; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    {:else}
+      <!-- YouTube sets its cookies as soon as its player loads, so it waits until someone asks for it. -->
+      <button class="button" type="button" onclick={() => (playing = true)}>Play the video from YouTube</button>
+    {/if}
   </div>
-</div>
+</section>
+
 <style>
-  div {
-    margin: 0 auto;
-    max-width: 90%;
+  .section {
+    display: grid;
+    gap: 1.25rem;
   }
-  p {
-    font-size: 18px;
-    margin: .8em 0;
+
+  .video {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 9;
+    border-radius: var(--radius);
+    background: var(--dark);
+    overflow: hidden;
   }
-  h3 {
-    font-size: 22px;
-    margin: 1em 0;
-  }
-  .vid_container {
+
+  iframe {
     width: 100%;
-    aspect-ratio: 16/9;
+    height: 100%;
+    border: 0;
   }
 </style>

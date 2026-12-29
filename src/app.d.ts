@@ -1,18 +1,15 @@
-// See https://kit.svelte.dev/docs/types#app
-// for information about these interfaces
 declare global {
-	namespace App {
-		// interface Error {}
-		// interface Locals {}
-		// interface PageData {}
-		// interface Platform {}
+	namespace svelteHTML {
+		// eslint-disable-next-line @typescript-eslint/no-unused-vars -- has to repeat Svelte's own declaration
+		interface HTMLAttributes<T> {
+			/** Names the field that only robots fill in. Netlify looks for this exact spelling. */
+			'netlify-honeypot'?: string;
+		}
 	}
 
-	namespace svelteHTML {
-		interface HTMLAttributes<T> {
-			'netlify-honeypot'?: string;
-			netlify?: boolean | string;
-		}
+	interface Window {
+		/** The queue Google Analytics reads. */
+		dataLayer?: unknown[];
 	}
 }
 
