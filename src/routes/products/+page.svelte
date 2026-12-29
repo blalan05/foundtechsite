@@ -1,5 +1,5 @@
 <script>
-  import SEOHead from "$lib/SEOHead.svelte";
+  import SEOHead from "#lib/SEOHead.svelte";
 </script>
 
 <SEOHead

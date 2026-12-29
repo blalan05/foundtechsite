@@ -8,8 +8,10 @@
     Scene,
   } from "three";
   import { onMount } from "svelte";
-  import spriteDot from "$lib/assets/Dot.webp";
-  import SEOHead from "$lib/SEOHead.svelte";
+  import spriteDot from "#lib/assets/Dot.webp";
+  import jobsDashboard from "#lib/assets/JobsDashboard.webp";
+  import jobSingle from "#lib/assets/JobSingle.webp";
+  import SEOHead from "#lib/SEOHead.svelte";
 
   onMount(async () => {
     var SEPARATION = 150,
@@ -31,6 +33,10 @@
 
     var windowHalfX = document.body.clientWidth / 2;
     var windowHalfY = window.innerHeight / 2;
+
+    // Advance the animation by elapsed time so it runs at the same speed
+    // regardless of the display's refresh rate. 1 unit = one 60fps frame.
+    var lastTime = performance.now();
 
     init();
     animate();
@@ -119,14 +125,22 @@
     function animate() {
       requestAnimationFrame(animate);
 
-      render();
+      var now = performance.now();
+      var delta = now - lastTime;
+      lastTime = now;
+      // Ignore long gaps (e.g. a backgrounded tab) so the wave doesn't jump.
+      var elapsed = Math.min(Math.max(delta, 0), 100) / (1000 / 60);
+
+      render(elapsed);
     }
 
-    function render() {
+    /** @param {number} elapsed */
+    function render(elapsed) {
+      var ease = 1 - Math.pow(1 - 0.05, elapsed);
       // @ts-ignore
-      camera.position.x += (mouseX - camera.position.x) * 0.05;
+      camera.position.x += (mouseX - camera.position.x) * ease;
       // @ts-ignore
-      camera.position.y += (-mouseY - camera.position.y) * 0.05;
+      camera.position.y += (-mouseY - camera.position.y) * ease;
       // @ts-ignore
       camera.lookAt(scene.position);
 
@@ -148,7 +162,7 @@
       // @ts-ignore
       renderer.render(scene, camera);
 
-      count += 0.05;
+      count += 0.05 * elapsed;
     }
   });
 </script>
@@ -245,9 +259,16 @@
           <a href="https://fullvue.io" target="_blank">Learn About FullVue!</a>
         </div>
         <div class="callout-screenshots">
-          <div class="screenshot-back">
-            <div class="screenshot-front"></div>
-          </div>
+          <img
+            class="screenshot-back"
+            src={jobsDashboard}
+            alt="FullVue jobs dashboard"
+          />
+          <img
+            class="screenshot-front"
+            src={jobSingle}
+            alt="FullVue job detail view"
+          />
         </div>
       </div>
     </div>
@@ -599,7 +620,7 @@
   }
 
   .cards-callout-bg {
-    background-image: url("$lib/assets/Homepage-2-fixed.webp");
+    background-image: url("#lib/assets/Homepage-2-fixed.webp");
     background-size: 100% 100%;
     background-repeat: no-repeat;
     background-position-y: bottom;
@@ -711,13 +732,13 @@
   }
 
   .cards .card-bg .card-graphic.app-dev {
-    background-image: url("$lib/assets/app-dev-light.webp");
+    background-image: url("#lib/assets/app-dev-light.webp");
   }
   .cards .card-bg .card-graphic.soft-int {
-    background-image: url("$lib/assets/integration-edited.webp");
+    background-image: url("#lib/assets/integration-edited.webp");
   }
   .cards .card-bg .card-graphic.maint-sup {
-    background-image: url("$lib/assets/Software-Maintenance-and-Support.webp");
+    background-image: url("#lib/assets/Software-Maintenance-and-Support.webp");
     background-position: center;
     background-repeat: no-repeat;
   }
@@ -750,37 +771,35 @@
   }
 
   .callout-screenshots {
-    display: flex;
-    height: 25em;
-    align-items: flex-end;
+    position: relative;
     width: 95%;
+    max-width: 36rem;
+    aspect-ratio: 16 / 11;
+    align-self: center;
+  }
+
+  .callout-screenshots img {
+    position: absolute;
+    width: 78%;
+    height: auto;
+    border-radius: 20px 20px 0 0;
+    box-shadow: 8px 8px 30px rgba(0, 0, 0, 0.35);
   }
 
   .callout-screenshots .screenshot-back {
-    background-image: url("$lib/assets/JobsDashboard.webp");
-    background-size: cover;
-    width: 75%;
-    height: 85%;
-    position: relative;
-    left: 20%;
-    display: flex;
-    align-items: flex-end;
-    border-radius: 35px 35px 0 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
   }
 
   .callout-screenshots .screenshot-front {
-    background-image: url("$lib/assets/JobSingle.webp");
-    background-size: cover;
-    width: 75%;
-    height: 75%;
-    position: relative;
-    left: -20%;
-    border-radius: 35px 35px 0 0;
-    box-shadow: 4px 0px 6px -2px var(--blue);
+    left: 0;
+    bottom: 8%;
+    z-index: 2;
   }
 
   .quote-container {
-    background-image: url("$lib/assets/quote_background.webp");
+    background-image: url("#lib/assets/quote_background.webp");
     background-repeat: no-repeat;
     background-size: cover;
     height: 8em;
@@ -789,7 +808,7 @@
   }
 
   .approach-cta-bg {
-    background-image: url("$lib/assets/Homepage-4.webp");
+    background-image: url("#lib/assets/Homepage-4.webp");
     background-size: cover;
     background-repeat: no-repeat;
     background-position-y: bottom;
@@ -954,10 +973,9 @@
     }
 
     .callout-screenshots {
-      display: flex;
-      width: 65%;
-      height: 100%;
-      align-items: flex-end;
+      width: 55%;
+      max-width: none;
+      align-self: flex-end;
     }
 
     .call-to-action h2 {
