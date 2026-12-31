@@ -11,6 +11,7 @@
         { href: "/services", label: "Custom software" },
         { href: "/services/inventory-software", label: "Inventory software" },
         { href: "/services/quickbooks-integration", label: "QuickBooks integration" },
+        { href: "/services/spreadsheets", label: "Replacing spreadsheets" },
         { href: "/services/hardware", label: "Hardware" },
       ],
     },

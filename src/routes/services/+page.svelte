@@ -39,10 +39,13 @@
   description="Custom inventory software, QuickBooks Online tools and hardware for small manufacturers and hands-on businesses, built in Appleton, Wisconsin. See recent projects."
 />
 
-<Hero
-  lead="For small manufacturers, trades and other hands-on businesses that have outgrown their spreadsheets. Built in Appleton, Wisconsin, by the people you talk to."
->
+<Hero>
   {#snippet title()}Custom software built around <span class="brand-text">how you work</span>{/snippet}
+  {#snippet lead()}
+    For small manufacturers, trades and other hands-on businesses that have
+    <a href="/services/spreadsheets">outgrown their spreadsheets</a>. Built in Appleton, Wisconsin, by the people you
+    talk to.
+  {/snippet}
   <a class="button" href="/contact?topic=software">Tell us what you need</a>
   <a class="button secondary" href="#projects">See recent projects</a>
 </Hero>
@@ -107,10 +110,25 @@
 <section class="section container start">
   <h2>How it starts</h2>
   <HowItWorks />
-  <p>
-    Not sure you need something custom? <a href="/fullvue">FullVue</a>, the ERP we make, already covers quotes, jobs,
-    purchasing, inventory and invoicing. If it fits, we'll say so.
-  </p>
+  <div class="columns">
+    <section>
+      <h2>What changes the price</h2>
+      <p>You get a quote for your own project. These four things change it the most, so tell us what you know:</p>
+      <ul>
+        <li>How many people will use it, and in how many places</li>
+        <li>What it has to work with: QuickBooks Online, a scanner, a vendor's file</li>
+        <li>How much of your old data has to come along</li>
+        <li>Whether it needs a device of its own</li>
+      </ul>
+    </section>
+    <section>
+      <h2>Not sure you need something custom?</h2>
+      <p>
+        <a href="/fullvue">FullVue</a>, the ERP we make, already covers quotes, jobs, purchasing, inventory and
+        invoicing. Its prices are posted, so you can compare before you talk to anyone. If it fits, we'll say so.
+      </p>
+    </section>
+  </div>
 </section>
 
 <CallToAction
@@ -131,6 +149,7 @@
   }
 
   .start {
+    gap: clamp(2rem, 5vw, 3.5rem);
     padding-top: 0;
   }
 </style>
