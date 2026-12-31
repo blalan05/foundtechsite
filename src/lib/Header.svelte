@@ -39,6 +39,9 @@
     <img src={logo} alt="Foundational Technologies, home" width="250" height="50" />
   </a>
 
+  {#if !isCurrent("/contact")}
+    <a class="button quick" href="/contact">Contact us</a>
+  {/if}
   <button
     bind:this={menuButton}
     type="button"
@@ -76,6 +79,7 @@
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
+    container-type: inline-size;
     height: var(--header);
     padding-inline: var(--gutter);
     background: white;
@@ -113,6 +117,15 @@
 
   li a.inside:not(.button) {
     border-color: var(--green);
+  }
+
+  .quick {
+    display: none;
+    flex-shrink: 0;
+    min-height: 2.75rem;
+    margin-left: auto;
+    padding: 0.5rem 0.75rem;
+    font-size: 1rem;
   }
 
   .menu-button {
@@ -157,6 +170,13 @@
   }
 
   @media (max-width: 53.99rem) {
+    /* Only where it fits beside the logo: not on the narrowest phones, nor with very large text. */
+    @container (min-width: 20rem) {
+      .quick {
+        display: inline-flex;
+      }
+    }
+
     .menu-button {
       display: block;
     }
@@ -202,7 +222,8 @@
       padding-block: 0.75rem;
     }
 
-    .menu-button {
+    .menu-button,
+    .quick {
       display: none;
     }
 
