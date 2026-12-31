@@ -48,7 +48,7 @@
   const CLOSER_LOOK = [
     {
       title: "Truck and warehouse stock",
-      text: "See what each warehouse and truck holds, and which job used it.",
+      text: "See what each warehouse and truck holds, and which job used each part.",
       href: `${FULLVUE_SITE}/features/inventory`,
     },
     {
@@ -58,11 +58,11 @@
     },
     {
       title: "Requests from your website",
-      text: "Customers say what they need and which day suits them, on a page with your logo. You set the real time.",
+      text: "Customers say what they need and which day suits them, on a page with your logo. You choose the final time.",
       href: `${FULLVUE_SITE}/features/online-booking`,
     },
     {
-      title: "Next to the names you know",
+      title: "How FullVue compares",
       text: "What Jobber, Housecall Pro and RepairShopr do better, what FullVue does better, and what each one costs.",
       href: `${FULLVUE_SITE}/compare`,
     },
@@ -137,8 +137,9 @@
       />
     {/snippet}
     <p>
-      Hours, materials and mileage go on the job, and you pick from them when you make the invoice. You can
-      <a href="/services/quickbooks-integration">send it on to QuickBooks Online</a>, one way, without typing it again.
+      Hours, materials and mileage go on the job, and you pick from them when you make the invoice. Once
+      QuickBooks Online is connected, <a href="/services/quickbooks-integration">the invoice goes there too</a> when you
+      save it, one way, without typing it again.
     </p>
   </Feature>
 </div>

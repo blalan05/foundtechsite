@@ -16,9 +16,9 @@
 
 <Hero
   parent={{ href: "/services", label: "Services" }}
-  lead="A spreadsheet is a good place to start. Here is how to tell when yours has turned into a second job, and what to try before you pay for software."
+  lead="A spreadsheet is a good place to start. Here is how to tell when yours has turned into a second job, and what to try before you have something built."
 >
-  {#snippet title()}When the <span class="brand-text">spreadsheet</span> can't keep up{/snippet}
+  {#snippet title()}Replacing a <span class="brand-text">spreadsheet</span> that can't keep up{/snippet}
   <a class="button" href="/contact?topic=software">Tell us about your spreadsheet</a>
 </Hero>
 
@@ -35,9 +35,12 @@
     </section>
 
     <section>
-      <h2>What to try, cheapest first</h2>
+      <h2>What to try, simplest first</h2>
       <ol>
-        <li><strong>Keep it.</strong> If one person uses it and trusts it, tidy it up and move on.</li>
+        <li>
+          <strong>Keep it.</strong> If it's right and nobody waits on it, tidy it up and move on. If the trouble is several
+          copies, try one shared online copy first.
+        </li>
         <li>
           <strong>Buy something ready-made.</strong> If your work is quotes, jobs, parts and invoices, look at
           <a href="/fullvue">FullVue, our ERP</a>.
@@ -63,8 +66,9 @@
       />
     {/snippet}
     <p>
-      A client had thousands of parts to get from vendors' files into QuickBooks Online. Our importer matches the columns,
-      works out the sales prices, shows which rows have a problem, and then loads the items.
+      A client had thousands of parts to get from vendors' files into QuickBooks Online. They match a
+      vendor's columns and save the match for next time. The importer then works out the sales prices, shows which rows
+      have a problem, and loads the items.
     </p>
     <a class="button secondary" href="/products/inventory-importer">See the Inventory Importer</a>
   </Feature>
@@ -91,10 +95,3 @@
   text="Tell us who uses it, what goes wrong and where the numbers go next. You don't need to send the file."
   topic="software"
 />
-
-<style>
-  .features {
-    display: grid;
-    gap: clamp(3rem, 7vw, 5rem);
-  }
-</style>

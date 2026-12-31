@@ -75,11 +75,6 @@
 />
 
 <style>
-  .features {
-    display: grid;
-    gap: clamp(3rem, 7vw, 5rem);
-  }
-
   .photos {
     display: grid;
     grid-template-columns: 1fr 1fr;

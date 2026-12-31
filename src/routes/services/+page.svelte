@@ -113,19 +113,20 @@
   <div class="columns">
     <section>
       <h2>What changes the price</h2>
-      <p>You get a quote for your own project. These four things change it the most, so tell us what you know:</p>
+      <p>These four things change it the most, so tell us what you know:</p>
       <ul>
         <li>How many people will use it, and in how many places</li>
         <li>What it has to work with: QuickBooks Online, a scanner, a vendor's file</li>
         <li>How much of your old data has to come along</li>
-        <li>Whether it needs a device of its own</li>
+        <li>Whether it needs its own hardware, such as a camera or a sensor</li>
       </ul>
     </section>
     <section>
       <h2>Not sure you need something custom?</h2>
       <p>
         <a href="/fullvue">FullVue</a>, the ERP we make, already covers quotes, jobs, purchasing, inventory and
-        invoicing. Its prices are posted, so you can compare before you talk to anyone. If it fits, we'll say so.
+        invoicing. Most of its prices are posted, so you can see what it costs before you talk to anyone. If it fits, we'll
+        say so.
       </p>
     </section>
   </div>

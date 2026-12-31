@@ -50,7 +50,8 @@
         It goes one way: nothing is pulled back, and your jobs and inventory stay in FullVue.
       </p>
       <p>
-        Your accountant keeps working in QuickBooks. Send one invoice first and check it together before you rely on it.
+        Your accountant keeps working in QuickBooks. Start with one invoice, and check with
+        your accountant that it arrived correctly before you rely on it.
       </p>
       <p><a href="{FULLVUE_SITE}/integrations/quickbooks">How FullVue works with QuickBooks Online</a></p>
     </section>
@@ -58,7 +59,7 @@
       <h2>What to tell us</h2>
       <p>You don't need a specification. These four answers are enough to start:</p>
       <ul>
-        <li>Where the numbers are now: a spreadsheet, a vendor's file, another program</li>
+        <li>Where the numbers are now: <a href="/services/spreadsheets">a spreadsheet</a>, a vendor's file, another program</li>
         <li>What should end up in QuickBooks: items, invoices, bills, payments</li>
         <li>How often it happens, and roughly how many rows</li>
         <li>Whether you use QuickBooks Online or QuickBooks Desktop</li>
@@ -72,10 +73,3 @@
   text="Tell us which numbers, from where to where. We'll tell you whether a tool is worth building."
   topic="integration"
 />
-
-<style>
-  .features {
-    display: grid;
-    gap: clamp(3rem, 7vw, 5rem);
-  }
-</style>

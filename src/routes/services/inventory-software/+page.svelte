@@ -61,6 +61,9 @@
       expiry date, or by serial number, next to your jobs, purchasing and invoicing. Custom software earns its cost when
       your process has steps that no ready-made system knows about. Tell us how you work and we'll say which one fits.
     </p>
+    <p>
+      Counting in a spreadsheet today? <a href="/services/spreadsheets">Here is how to tell when it's time to replace it</a>.
+    </p>
   </section>
 </div>
 
@@ -71,11 +74,6 @@
 />
 
 <style>
-  .features {
-    display: grid;
-    gap: clamp(3rem, 7vw, 5rem);
-  }
-
   .choice {
     display: grid;
     gap: 1rem;

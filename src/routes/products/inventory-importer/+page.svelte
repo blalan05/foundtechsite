@@ -81,11 +81,6 @@
 />
 
 <style>
-  .features {
-    display: grid;
-    gap: clamp(3rem, 7vw, 5rem);
-  }
-
   ol {
     padding-left: 1.5rem;
   }
