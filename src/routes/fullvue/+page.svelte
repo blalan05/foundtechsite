@@ -9,19 +9,19 @@
   const MODULES = [
     {
       title: "Core",
-      text: "Customers, employees, jobs and inventory, with tasks, time, materials and costs on every job.",
+      text: "Customers, employees, jobs and inventory, with tasks, time and materials on every job.",
       href: `${FULLVUE_SITE}/modules/jobs`,
       label: "See the Core module",
     },
     {
       title: "Sales",
-      text: "Follow each lead, build the quote, and send a link your customer can sign without an account.",
+      text: "Follow each lead, build the quote, and send it as a link your customer can open without an account.",
       href: `${FULLVUE_SITE}/modules/sales`,
       label: "See the Sales module",
     },
     {
       title: "Field",
-      text: "A crew's time, materials and mileage on one sheet, and a schedule for the work away from the shop.",
+      text: "Materials and mileage for a visit on one sheet, and a schedule for the work away from the shop.",
       href: `${FULLVUE_SITE}/modules/field`,
       label: "See the Field module",
     },
@@ -33,28 +33,52 @@
     },
     {
       title: "Purchasing",
-      text: "Purchase orders, vendor bills, and what you owe and when.",
+      text: "Purchase orders, vendor bills, and when each bill is due.",
       href: `${FULLVUE_SITE}/modules/purchasing`,
       label: "See the Purchasing module",
     },
     {
       title: "Attendance",
-      text: "Time punches, leave and schedules, with hours ready to export for whoever runs your payroll.",
+      text: "Time punches and leave, with punched hours ready to export for whoever runs your payroll.",
       href: `${FULLVUE_SITE}/modules/attendance`,
       label: "See the Attendance module",
     },
   ];
 
-  // The same description fullvue.io gives search engines, so both sites tell one story.
+  const CLOSER_LOOK = [
+    {
+      title: "Truck and warehouse stock",
+      text: "See what each warehouse and truck holds, and which job used it.",
+      href: `${FULLVUE_SITE}/features/inventory`,
+    },
+    {
+      title: "Working without a signal",
+      text: "A crew can log time, parts and photos with no signal. The phone keeps them and sends them once it has a good connection.",
+      href: `${FULLVUE_SITE}/features/offline-field-app`,
+    },
+    {
+      title: "Requests from your website",
+      text: "Customers say what they need and which day suits them, on a page with your logo. You set the real time.",
+      href: `${FULLVUE_SITE}/features/online-booking`,
+    },
+    {
+      title: "Next to the names you know",
+      text: "What Jobber, Housecall Pro and RepairShopr do better, what FullVue does better, and what each one costs.",
+      href: `${FULLVUE_SITE}/compare`,
+    },
+  ];
+
+  // The id and the words fullvue.io gives search engines, so both sites describe one product.
   const APPLICATION = {
     "@type": "SoftwareApplication",
+    "@id": `${FULLVUE_SITE}/#app`,
     name: "FullVue",
     applicationCategory: "BusinessApplication",
-    operatingSystem: "Web, Android",
+    operatingSystem: "Web",
     url: FULLVUE_SITE,
     description:
-      "Modular ERP for small time-and-materials businesses: jobs, field, invoicing, purchasing, counter/POS, attendance, one-way QuickBooks Online push, and Ask FullVue AI.",
-    publisher: { "@id": ORGANIZATION["@id"] },
+      "FullVue is modular ERP for small businesses that run jobs: quotes, scheduling, field work, inventory, purchasing, invoicing, and accounting in one place.",
+    creator: { "@id": ORGANIZATION["@id"] },
   };
 </script>
 
@@ -74,7 +98,7 @@
 </Hero>
 
 <div class="section container features">
-  <Feature title="The quote becomes the job">
+  <Feature title="Quotes your customer can sign online">
     {#snippet media()}
       <enhanced:img
         src="#lib/assets/fullvue/quote.webp"
@@ -83,8 +107,8 @@
       />
     {/snippet}
     <p>
-      Send your customer a link. They read the quote and sign it from their phone or computer, with no account to set up.
-      When you turn the signed quote into a job, the tasks and materials you quoted come with it.
+      Build the quote from your tasks, parts and prices, and send your customer a link. They read it and sign by typing
+      their name, on a phone or a computer, with no account to set up.
     </p>
   </Feature>
 
@@ -98,8 +122,8 @@
       />
     {/snippet}
     <p>
-      Jobs and people share one schedule, by the month, the week or the day. Color it by status and late work shows in
-      red. When someone asks what's next, the answer is on the screen.
+      Jobs and people share one schedule, by the week or the day. Color it by status and late work shows in red. When
+      someone asks what's next, the answer is on the screen.
     </p>
   </Feature>
 
@@ -113,11 +137,23 @@
       />
     {/snippet}
     <p>
-      Hours, materials and mileage go on the job as they happen, so the invoice is built from what was done. You can
-      send it on to QuickBooks Online, one way, without typing it again.
+      Hours, materials and mileage go on the job, and you pick from them when you make the invoice. You can
+      <a href="/services/quickbooks-integration">send it on to QuickBooks Online</a>, one way, without typing it again.
     </p>
   </Feature>
 </div>
+
+<section class="section container closer">
+  <h2>A closer look on fullvue.io</h2>
+  <ul>
+    {#each CLOSER_LOOK as { title, text, href } (href)}
+      <li>
+        <h3><a {href}>{title}</a></h3>
+        <p>{text}</p>
+      </li>
+    {/each}
+  </ul>
+</section>
 
 <section class="modules">
   <div class="section container">
@@ -162,6 +198,30 @@
 
   .features {
     gap: clamp(3rem, 7vw, 5rem);
+  }
+
+  .closer {
+    padding-top: 0;
+  }
+
+  .closer ul {
+    display: grid;
+    gap: 2rem clamp(2rem, 5vw, 4rem);
+    list-style: none;
+  }
+
+  .closer li {
+    display: grid;
+    align-content: start;
+    gap: 0.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--line);
+  }
+
+  @media (min-width: 44rem) {
+    .closer ul {
+      grid-template-columns: 1fr 1fr;
+    }
   }
 
   .modules {

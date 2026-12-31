@@ -7,7 +7,7 @@
   const PRODUCTS = [
     {
       title: "FullVue",
-      text: "Our main product: an ERP for small businesses that bill time and materials. Quotes customers can sign online, jobs, scheduling, invoicing, purchasing, inventory, counter sales and attendance in one system.",
+      text: "Our main product: an ERP for small businesses that bill time and materials. Quotes, jobs, scheduling, invoicing, purchasing, inventory, counter sales and attendance in one system.",
       href: "/fullvue",
       label: "See what FullVue does",
     },
