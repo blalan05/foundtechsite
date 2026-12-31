@@ -38,6 +38,11 @@ export const ORGANIZATION = {
 		addressRegion: 'WI',
 		addressCountry: 'US'
 	},
+	// The same company on other sites, so search engines don't mix us up with others of a similar name.
+	sameAs: [
+		'https://www.linkedin.com/company/foundationaltechnologies',
+		'https://www.goodfirms.co/company/foundational-technologies-llc'
+	],
 	areaServed: { '@type': 'Country', name: 'United States' },
 	knowsAbout: ['Custom software development', 'ERP software', 'Inventory management', 'QuickBooks integration', 'Raspberry Pi systems']
 };
