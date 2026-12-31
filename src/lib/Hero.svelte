@@ -63,6 +63,11 @@
     content: "\2039\a0";
   }
 
+  /* The link blue is too faint on this background. */
+  .lead :global(a) {
+    color: var(--blue-dark);
+  }
+
   h1 {
     max-width: 52rem;
   }

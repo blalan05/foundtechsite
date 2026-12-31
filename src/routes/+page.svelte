@@ -53,7 +53,7 @@
 <Hero
   lead="We're a small, veteran-owned company in Appleton, Wisconsin. We build software around the way you work, connect it to QuickBooks Online, and make FullVue, our own ERP."
 >
-  {#snippet title()}<span class="brand-text">Custom software</span> for small businesses{/snippet}
+  {#snippet title()}<span class="brand-text">Custom software</span> for&nbsp;small businesses{/snippet}
   {#snippet backdrop()}<HeroWave />{/snippet}
   <a class="button" href="/contact">Tell us what you need</a>
   <a class="button secondary" href="/services#projects">See our work</a>
